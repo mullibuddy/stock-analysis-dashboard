@@ -12,7 +12,7 @@ Four phases that build strictly in dependency order: load-bearing infrastructure
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation** - TypeScript types, Finnhub API library, data route with parallel fetching, AI route skeleton
+- [x] **Phase 1: Foundation** - TypeScript types, Finnhub API library, data route with parallel fetching, AI route skeleton
 - [ ] **Phase 2: Dashboard UI** - Landing page, dashboard shell, hero bar, price chart, metrics, analyst sentiment, earnings, news feed
 - [ ] **Phase 3: AI Integration** - Claude streaming route, client-side stream consumer, state machine, structured JSON output, news summaries
 - [ ] **Phase 4: Polish & Production** - Progressive loading, skeleton states, error handling, mobile layout, market-closed detection, production build verification
@@ -34,8 +34,8 @@ Decimal phases appear between their surrounding integers in numeric order.
 Plans:
 - [x] 01-01: Project scaffold — Next.js 14 App Router, TypeScript, Tailwind CSS v3, Recharts, Anthropic SDK, environment variables
 - [x] 01-02: TypeScript types and Finnhub API library — all 7 endpoint types, typed fetch functions, null/zero handling
-- [ ] 01-03: Data API route — `/api/stock-data` with Promise.allSettled, ticker validation, cache: no-store, unified payload shape
-- [ ] 01-04: AI route skeleton — `/api/ai-analysis` stub that accepts payload and returns placeholder (wired fully in Phase 3)
+- [x] 01-03: Data API route — `/api/stock-data` with Promise.allSettled, ticker validation, cache: no-store, unified payload shape
+- [x] 01-04: AI route skeleton — `/api/ai-analysis` stub that accepts payload and returns placeholder (wired fully in Phase 3)
 
 ### Phase 2: Dashboard UI
 **Goal**: Every visual section of the dashboard renders correctly against real Finnhub data — hero bar, price chart with time toggles, metrics grid, analyst sentiment, earnings snapshot, and news feed all display, handle missing data gracefully, and compose into the correct desktop layout
@@ -96,7 +96,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 2/4 | In Progress | - |
+| 1. Foundation | 4/4 | Complete | 2026-05-21 |
 | 2. Dashboard UI | 0/4 | Not started | - |
 | 3. AI Integration | 0/3 | Not started | - |
 | 4. Polish & Production | 0/3 | Not started | - |
