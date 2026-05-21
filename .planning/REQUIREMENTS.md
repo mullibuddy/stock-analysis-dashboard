@@ -7,8 +7,8 @@
 
 ### Setup & Infrastructure
 
-- [ ] **SETUP-01**: Project scaffolded with Next.js 14 App Router, TypeScript, Tailwind CSS v3, and all required dependencies
-- [ ] **SETUP-02**: Environment variables configured for FINNHUB_API_KEY and ANTHROPIC_API_KEY (server-side only, never exposed to client)
+- [x] **SETUP-01**: Project scaffolded with Next.js 14 App Router, TypeScript, Tailwind CSS v3, and all required dependencies
+- [x] **SETUP-02**: Environment variables configured for FINNHUB_API_KEY and ANTHROPIC_API_KEY (server-side only, never exposed to client)
 - [ ] **SETUP-03**: TypeScript types defined for all Finnhub API responses and AI analysis output
 - [ ] **SETUP-04**: Finnhub API client library built with typed functions for all 7 endpoints (quote, profile, candles, recommendations, news, metrics, earnings)
 - [ ] **SETUP-05**: Anthropic API client configured with claude-sonnet-4-6
@@ -131,8 +131,8 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| SETUP-01 | Phase 1: Foundation | Pending |
-| SETUP-02 | Phase 1: Foundation | Pending |
+| SETUP-01 | Phase 1: Foundation | Complete |
+| SETUP-02 | Phase 1: Foundation | Complete |
 | SETUP-03 | Phase 1: Foundation | Pending |
 | SETUP-04 | Phase 1: Foundation | Pending |
 | SETUP-05 | Phase 1: Foundation | Pending |
