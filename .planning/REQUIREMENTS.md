@@ -1,0 +1,154 @@
+# Requirements: AI Stock Analysis Dashboard
+
+**Defined:** 2026-05-20
+**Core Value:** Enter a ticker and see the full picture in one place — price, metrics, analyst sentiment, and an AI-generated bull/bear analysis — without bouncing between tabs.
+
+## v1 Requirements
+
+### Setup & Infrastructure
+
+- [ ] **SETUP-01**: Project scaffolded with Next.js 14 App Router, TypeScript, Tailwind CSS v3, and all required dependencies
+- [ ] **SETUP-02**: Environment variables configured for FINNHUB_API_KEY and ANTHROPIC_API_KEY (server-side only, never exposed to client)
+- [ ] **SETUP-03**: TypeScript types defined for all Finnhub API responses and AI analysis output
+- [ ] **SETUP-04**: Finnhub API client library built with typed functions for all 7 endpoints (quote, profile, candles, recommendations, news, metrics, earnings)
+- [ ] **SETUP-05**: Anthropic API client configured with claude-sonnet-4-6
+
+### Data Fetching
+
+- [ ] **DATA-01**: `/api/stock-data` route fetches all 7 Finnhub endpoints in parallel via `Promise.allSettled` and returns a unified typed payload
+- [ ] **DATA-02**: Ticker validation occurs before any data fetch — invalid tickers return a structured error, not a crash
+- [ ] **DATA-03**: All Finnhub responses handle null/zero values gracefully (market closed returns zeros, not errors)
+- [ ] **DATA-04**: API route uses `cache: 'no-store'` to ensure fresh data on every request
+- [ ] **DATA-05**: `/api/ai-analysis` route accepts the Finnhub payload and returns a streaming Claude response with bull case, bear case, verdict, and news summaries
+
+### Dashboard Shell
+
+- [ ] **DASH-01**: Landing page (`/`) renders a ticker input form that navigates to `/dashboard/[ticker]` on submit
+- [ ] **DASH-02**: Dynamic route `/dashboard/[ticker]` validates the ticker and renders the full dashboard layout
+- [ ] **DASH-03**: Desktop layout matches spec: Hero (full width), Chart (60%) + Metrics (40%), AI Bull | AI Bear (50/50), AI Verdict (full width), Analyst (40%) + Earnings (60%), News (full width)
+- [ ] **DASH-04**: All Finnhub data is fetched as a promise (not awaited) at the page level and passed to Suspense-wrapped child sections
+
+### Hero Bar
+
+- [ ] **HERO-01**: Hero bar displays company logo, name, ticker symbol, exchange badge (NYSE/NASDAQ), and last updated timestamp
+- [ ] **HERO-02**: Current price displayed large and prominent with tabular/monospace figures
+- [ ] **HERO-03**: Day change shown in both dollars and percentage — green (#10B981) if positive, red (#F43F5E) if negative
+- [ ] **HERO-04**: Market cap displayed in hero bar
+
+### Price Chart
+
+- [ ] **CHART-01**: Line chart renders historical closing prices using Recharts with fixed pixel height (not percentage — avoids 0px prod build bug)
+- [ ] **CHART-02**: Default view is 1 month of daily closing prices
+- [ ] **CHART-03**: Time range toggle (1W / 1M / 3M / 6M / 1Y) updates the chart data on selection
+- [ ] **CHART-04**: Chart line is green when current price is above the period open price, red when below
+- [ ] **CHART-05**: Subtle gradient fill rendered under the chart line
+- [ ] **CHART-06**: Hover tooltip shows date and closing price
+- [ ] **CHART-07**: 52-week high and low displayed as reference lines on the chart
+- [ ] **CHART-08**: All Recharts components use `"use client"` directive
+
+### Key Metrics Grid
+
+- [ ] **METR-01**: Metrics grid displays 8 cards: P/E Ratio, EPS (TTM), 52-Week High, 52-Week Low, Beta, Dividend Yield, Day Volume, Avg Volume
+- [ ] **METR-02**: Each metric card includes a plain-English one-line explanation of what the number means (e.g., "Investors pay $28.40 for every $1 of earnings")
+- [ ] **METR-03**: Missing metric values (null/undefined from Finnhub) display as "—" rather than 0 or crashing
+
+### AI Analysis
+
+- [ ] **AI-01**: `/api/ai-analysis` route calls Claude claude-sonnet-4-6 with ticker, price, P/E, 52W range, and recent news headlines as context — no separate web search
+- [ ] **AI-02**: Claude response streams token-by-token via `ReadableStream` — not buffered before returning
+- [ ] **AI-03**: Prompt instructs Claude to return structured JSON: `{ bullCase: string[], bearCase: string[], verdict: string, newsSummaries: string[] }`
+- [ ] **AI-04**: Client-side JSON parser strips markdown fences before parsing and handles malformed JSON with a try/catch fallback
+- [ ] **AI-05**: `max_tokens` set to minimum 2048 to prevent truncation of the full analysis shape
+- [ ] **AI-06**: Bull case displays 3 specific, punchy sentences — green styling
+- [ ] **AI-07**: Bear case displays 3 specific, punchy sentences — red styling
+- [ ] **AI-08**: AI verdict displays as a single synthesis paragraph below the two cases
+- [ ] **AI-09**: Disclaimer shown below analysis: "AI-generated analysis for informational purposes only. Not financial advice."
+
+### AI Loading State
+
+- [ ] **AIUX-01**: While Claude is generating, animated status messages cycle: "Searching recent news on [Company]..." → "Analyzing market conditions..." → "Building bull and bear cases..."
+- [ ] **AIUX-02**: AI section has its own client-side state machine: `idle | analyzing | streaming | complete | error`
+- [ ] **AIUX-03**: AI section triggers its fetch after Finnhub data resolves — not on page mount
+
+### Analyst Sentiment
+
+- [ ] **SENT-01**: Analyst sentiment section displays buy/hold/sell breakdown from Finnhub recommendations using a Recharts donut or horizontal bar chart
+- [ ] **SENT-02**: Chart is color-coded: green for Buy, yellow for Hold, red for Sell
+- [ ] **SENT-03**: Plain-English summary displayed below chart: "Of [N] analysts covering this stock, [X] say Buy, [Y] say Hold, and [Z] say Sell."
+- [ ] **SENT-04**: Section shows most recent month's data only
+
+### Earnings Snapshot
+
+- [ ] **EARN-01**: Earnings snapshot displays last 4 quarters with quarter label, expected EPS, and actual EPS
+- [ ] **EARN-02**: Each quarter shows a Beat / Miss / Met badge — green for beat, red for miss, gray for met
+- [ ] **EARN-03**: If earnings are within 30 days, a badge shows "Earnings in X days"
+- [ ] **EARN-04**: Section is hidden gracefully if no earnings data is available (no broken layout or empty state)
+
+### News Feed
+
+- [ ] **NEWS-01**: News feed displays 5 most recent news items from Finnhub (last 30 days)
+- [ ] **NEWS-02**: Each news card shows: headline (truncated to 2 lines), source name, publication date, and AI-generated one-sentence summary
+- [ ] **NEWS-03**: Each news card links to the full article (opens in new tab)
+- [ ] **NEWS-04**: If fewer than 5 articles exist, shows "No recent news found" gracefully — no layout break
+- [ ] **NEWS-05**: News summaries come from the Claude AI analysis call (not a separate API call)
+
+### UX & Polish
+
+- [ ] **UX-01**: Dashboard sections fade in progressively as data arrives — hero and chart first, AI analysis when ready
+- [ ] **UX-02**: Skeleton loaders display for each section while data is loading
+- [ ] **UX-03**: Invalid ticker shows a friendly error message: "We couldn't find data for [ticker]. Try a symbol like AAPL, TSLA, or NVDA."
+- [ ] **UX-04**: If Claude analysis fails, the data dashboard remains fully functional with a retry button for analysis only
+- [ ] **UX-05**: Mobile layout stacks all sections single column; price chart goes full width immediately after hero bar
+- [ ] **UX-06**: Market-closed state detected (Finnhub returns zero price) — UI shows last close price with a "Market Closed" indicator rather than $0.00
+- [ ] **UX-07**: Production build verified — Recharts heights set to fixed pixels (not percentage), all `"use client"` directives in place
+
+## v2 Requirements
+
+### Extended Features
+
+- **V2-01**: Multi-ticker watchlist view — save and track multiple stocks
+- **V2-02**: Portfolio mode — enter holdings, get combined dashboard view
+- **V2-03**: Price alerts — notify when stock hits a target price
+- **V2-04**: Comparison mode — two tickers side by side
+- **V2-05**: Export to PDF — one-page stock brief
+- **V2-06**: Dark mode
+- **V2-07**: Vercel deployment with live public URL
+
+## Out of Scope
+
+| Feature | Reason |
+|---------|--------|
+| Real-time WebSocket price streaming | Finnhub free tier; adds complexity for zero research-tool benefit |
+| Per-article AI news summaries as separate calls | Conflicts with sub-5s latency goal; main AI call already synthesizes news |
+| Full financial statements (income, balance sheet, cash flow) | Free tier data gaps; retail investors don't read raw financials |
+| Stock screener / filtering | Different product category entirely |
+| User accounts / authentication | Fully stateless by design; no database |
+| Portfolio / watchlist persistence | Requires database; v2 |
+| Claude web search tool | Adds latency; Finnhub data provides sufficient context for analysis |
+| Vercel deployment (v1) | Local-first; deploy when ready to publish |
+
+## Traceability
+
+| Requirement | Phase | Status |
+|-------------|-------|--------|
+| SETUP-01 through SETUP-05 | Phase 1 | Pending |
+| DATA-01 through DATA-05 | Phase 1 | Pending |
+| DASH-01 through DASH-04 | Phase 2 | Pending |
+| HERO-01 through HERO-04 | Phase 2 | Pending |
+| CHART-01 through CHART-08 | Phase 2 | Pending |
+| METR-01 through METR-03 | Phase 2 | Pending |
+| SENT-01 through SENT-04 | Phase 2 | Pending |
+| EARN-01 through EARN-04 | Phase 2 | Pending |
+| NEWS-01 through NEWS-05 | Phase 2 | Pending |
+| AI-01 through AI-09 | Phase 3 | Pending |
+| AIUX-01 through AIUX-03 | Phase 3 | Pending |
+| UX-01 through UX-07 | Phase 4 | Pending |
+
+**Coverage:**
+- v1 requirements: 52 total
+- Mapped to phases: 52
+- Unmapped: 0 ✓
+
+---
+*Requirements defined: 2026-05-20*
+*Last updated: 2026-05-20 after initial definition*
