@@ -131,24 +131,75 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| SETUP-01 through SETUP-05 | Phase 1 | Pending |
-| DATA-01 through DATA-05 | Phase 1 | Pending |
-| DASH-01 through DASH-04 | Phase 2 | Pending |
-| HERO-01 through HERO-04 | Phase 2 | Pending |
-| CHART-01 through CHART-08 | Phase 2 | Pending |
-| METR-01 through METR-03 | Phase 2 | Pending |
-| SENT-01 through SENT-04 | Phase 2 | Pending |
-| EARN-01 through EARN-04 | Phase 2 | Pending |
-| NEWS-01 through NEWS-05 | Phase 2 | Pending |
-| AI-01 through AI-09 | Phase 3 | Pending |
-| AIUX-01 through AIUX-03 | Phase 3 | Pending |
-| UX-01 through UX-07 | Phase 4 | Pending |
+| SETUP-01 | Phase 1: Foundation | Pending |
+| SETUP-02 | Phase 1: Foundation | Pending |
+| SETUP-03 | Phase 1: Foundation | Pending |
+| SETUP-04 | Phase 1: Foundation | Pending |
+| SETUP-05 | Phase 1: Foundation | Pending |
+| DATA-01 | Phase 1: Foundation | Pending |
+| DATA-02 | Phase 1: Foundation | Pending |
+| DATA-03 | Phase 1: Foundation | Pending |
+| DATA-04 | Phase 1: Foundation | Pending |
+| DATA-05 | Phase 1: Foundation | Pending |
+| DASH-01 | Phase 2: Dashboard UI | Pending |
+| DASH-02 | Phase 2: Dashboard UI | Pending |
+| DASH-03 | Phase 2: Dashboard UI | Pending |
+| DASH-04 | Phase 2: Dashboard UI | Pending |
+| HERO-01 | Phase 2: Dashboard UI | Pending |
+| HERO-02 | Phase 2: Dashboard UI | Pending |
+| HERO-03 | Phase 2: Dashboard UI | Pending |
+| HERO-04 | Phase 2: Dashboard UI | Pending |
+| CHART-01 | Phase 2: Dashboard UI | Pending |
+| CHART-02 | Phase 2: Dashboard UI | Pending |
+| CHART-03 | Phase 2: Dashboard UI | Pending |
+| CHART-04 | Phase 2: Dashboard UI | Pending |
+| CHART-05 | Phase 2: Dashboard UI | Pending |
+| CHART-06 | Phase 2: Dashboard UI | Pending |
+| CHART-07 | Phase 2: Dashboard UI | Pending |
+| CHART-08 | Phase 2: Dashboard UI | Pending |
+| METR-01 | Phase 2: Dashboard UI | Pending |
+| METR-02 | Phase 2: Dashboard UI | Pending |
+| METR-03 | Phase 2: Dashboard UI | Pending |
+| SENT-01 | Phase 2: Dashboard UI | Pending |
+| SENT-02 | Phase 2: Dashboard UI | Pending |
+| SENT-03 | Phase 2: Dashboard UI | Pending |
+| SENT-04 | Phase 2: Dashboard UI | Pending |
+| EARN-01 | Phase 2: Dashboard UI | Pending |
+| EARN-02 | Phase 2: Dashboard UI | Pending |
+| EARN-03 | Phase 2: Dashboard UI | Pending |
+| EARN-04 | Phase 2: Dashboard UI | Pending |
+| NEWS-01 | Phase 2: Dashboard UI | Pending |
+| NEWS-02 | Phase 2: Dashboard UI | Pending |
+| NEWS-03 | Phase 2: Dashboard UI | Pending |
+| NEWS-04 | Phase 2: Dashboard UI | Pending |
+| NEWS-05 | Phase 2: Dashboard UI | Pending |
+| AI-01 | Phase 3: AI Integration | Pending |
+| AI-02 | Phase 3: AI Integration | Pending |
+| AI-03 | Phase 3: AI Integration | Pending |
+| AI-04 | Phase 3: AI Integration | Pending |
+| AI-05 | Phase 3: AI Integration | Pending |
+| AI-06 | Phase 3: AI Integration | Pending |
+| AI-07 | Phase 3: AI Integration | Pending |
+| AI-08 | Phase 3: AI Integration | Pending |
+| AI-09 | Phase 3: AI Integration | Pending |
+| AIUX-01 | Phase 3: AI Integration | Pending |
+| AIUX-02 | Phase 3: AI Integration | Pending |
+| AIUX-03 | Phase 3: AI Integration | Pending |
+| UX-01 | Phase 4: Polish & Production | Pending |
+| UX-02 | Phase 4: Polish & Production | Pending |
+| UX-03 | Phase 4: Polish & Production | Pending |
+| UX-04 | Phase 4: Polish & Production | Pending |
+| UX-05 | Phase 4: Polish & Production | Pending |
+| UX-06 | Phase 4: Polish & Production | Pending |
+| UX-07 | Phase 4: Polish & Production | Pending |
 
 **Coverage:**
-- v1 requirements: 52 total
-- Mapped to phases: 52
-- Unmapped: 0 ✓
+- v1 requirements: 61 total
+- Mapped to phases: 61
+- Unmapped: 0
+
+**Note:** Original count of 52 was incorrect. Actual count is 61 requirements across 12 categories (SETUP×5, DATA×5, DASH×4, HERO×4, CHART×8, METR×3, SENT×4, EARN×4, NEWS×5, AI×9, AIUX×3, UX×7).
 
 ---
 *Requirements defined: 2026-05-20*
-*Last updated: 2026-05-20 after initial definition*
+*Last updated: 2026-05-20 after roadmap creation — traceability expanded to individual requirement rows, count corrected to 61*
