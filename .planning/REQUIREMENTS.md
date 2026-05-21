@@ -15,11 +15,11 @@
 
 ### Data Fetching
 
-- [ ] **DATA-01**: `/api/stock-data` route fetches all 7 Finnhub endpoints in parallel via `Promise.allSettled` and returns a unified typed payload
-- [ ] **DATA-02**: Ticker validation occurs before any data fetch — invalid tickers return a structured error, not a crash
+- [x] **DATA-01**: `/api/stock-data` route fetches all 7 Finnhub endpoints in parallel via `Promise.allSettled` and returns a unified typed payload
+- [x] **DATA-02**: Ticker validation occurs before any data fetch — invalid tickers return a structured error, not a crash
 - [x] **DATA-03**: All Finnhub responses handle null/zero values gracefully (market closed returns zeros, not errors)
-- [ ] **DATA-04**: API route uses `cache: 'no-store'` to ensure fresh data on every request
-- [ ] **DATA-05**: `/api/ai-analysis` route accepts the Finnhub payload and returns a streaming Claude response with bull case, bear case, verdict, and news summaries
+- [x] **DATA-04**: API route uses `cache: 'no-store'` to ensure fresh data on every request
+- [x] **DATA-05**: `/api/ai-analysis` route accepts the Finnhub payload and returns a streaming Claude response with bull case, bear case, verdict, and news summaries
 
 ### Dashboard Shell
 
@@ -140,7 +140,7 @@
 | DATA-02 | Phase 1: Foundation | Pending |
 | DATA-03 | Phase 1: Foundation | Complete |
 | DATA-04 | Phase 1: Foundation | Pending |
-| DATA-05 | Phase 1: Foundation | Pending |
+| DATA-05 | Phase 1: Foundation | Complete |
 | DASH-01 | Phase 2: Dashboard UI | Pending |
 | DASH-02 | Phase 2: Dashboard UI | Pending |
 | DASH-03 | Phase 2: Dashboard UI | Pending |
