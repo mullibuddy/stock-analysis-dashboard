@@ -32,8 +32,8 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: TBD
 
 Plans:
-- [ ] 01-01: Project scaffold — Next.js 14 App Router, TypeScript, Tailwind CSS v3, Recharts, Anthropic SDK, environment variables
-- [ ] 01-02: TypeScript types and Finnhub API library — all 7 endpoint types, typed fetch functions, null/zero handling
+- [x] 01-01: Project scaffold — Next.js 14 App Router, TypeScript, Tailwind CSS v3, Recharts, Anthropic SDK, environment variables
+- [x] 01-02: TypeScript types and Finnhub API library — all 7 endpoint types, typed fetch functions, null/zero handling
 - [ ] 01-03: Data API route — `/api/stock-data` with Promise.allSettled, ticker validation, cache: no-store, unified payload shape
 - [ ] 01-04: AI route skeleton — `/api/ai-analysis` stub that accepts payload and returns placeholder (wired fully in Phase 3)
 
@@ -96,7 +96,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 1/4 | In Progress|  |
+| 1. Foundation | 2/4 | In Progress | - |
 | 2. Dashboard UI | 0/4 | Not started | - |
 | 3. AI Integration | 0/3 | Not started | - |
 | 4. Polish & Production | 0/3 | Not started | - |

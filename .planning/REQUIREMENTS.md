@@ -9,15 +9,15 @@
 
 - [x] **SETUP-01**: Project scaffolded with Next.js 14 App Router, TypeScript, Tailwind CSS v3, and all required dependencies
 - [x] **SETUP-02**: Environment variables configured for FINNHUB_API_KEY and ANTHROPIC_API_KEY (server-side only, never exposed to client)
-- [ ] **SETUP-03**: TypeScript types defined for all Finnhub API responses and AI analysis output
-- [ ] **SETUP-04**: Finnhub API client library built with typed functions for all 7 endpoints (quote, profile, candles, recommendations, news, metrics, earnings)
-- [ ] **SETUP-05**: Anthropic API client configured with claude-sonnet-4-6
+- [x] **SETUP-03**: TypeScript types defined for all Finnhub API responses and AI analysis output
+- [x] **SETUP-04**: Finnhub API client library built with typed functions for all 7 endpoints (quote, profile, candles, recommendations, news, metrics, earnings)
+- [x] **SETUP-05**: Anthropic API client configured with claude-sonnet-4-6
 
 ### Data Fetching
 
 - [ ] **DATA-01**: `/api/stock-data` route fetches all 7 Finnhub endpoints in parallel via `Promise.allSettled` and returns a unified typed payload
 - [ ] **DATA-02**: Ticker validation occurs before any data fetch — invalid tickers return a structured error, not a crash
-- [ ] **DATA-03**: All Finnhub responses handle null/zero values gracefully (market closed returns zeros, not errors)
+- [x] **DATA-03**: All Finnhub responses handle null/zero values gracefully (market closed returns zeros, not errors)
 - [ ] **DATA-04**: API route uses `cache: 'no-store'` to ensure fresh data on every request
 - [ ] **DATA-05**: `/api/ai-analysis` route accepts the Finnhub payload and returns a streaming Claude response with bull case, bear case, verdict, and news summaries
 
@@ -133,12 +133,12 @@
 |-------------|-------|--------|
 | SETUP-01 | Phase 1: Foundation | Complete |
 | SETUP-02 | Phase 1: Foundation | Complete |
-| SETUP-03 | Phase 1: Foundation | Pending |
-| SETUP-04 | Phase 1: Foundation | Pending |
-| SETUP-05 | Phase 1: Foundation | Pending |
+| SETUP-03 | Phase 1: Foundation | Complete |
+| SETUP-04 | Phase 1: Foundation | Complete |
+| SETUP-05 | Phase 1: Foundation | Complete |
 | DATA-01 | Phase 1: Foundation | Pending |
 | DATA-02 | Phase 1: Foundation | Pending |
-| DATA-03 | Phase 1: Foundation | Pending |
+| DATA-03 | Phase 1: Foundation | Complete |
 | DATA-04 | Phase 1: Foundation | Pending |
 | DATA-05 | Phase 1: Foundation | Pending |
 | DASH-01 | Phase 2: Dashboard UI | Pending |
