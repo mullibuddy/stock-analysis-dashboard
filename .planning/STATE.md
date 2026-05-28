@@ -3,9 +3,9 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 02-01-PLAN.md
-last_updated: "2026-05-28T01:01:45Z"
-last_activity: 2026-05-28 — Completed Plan 02-01 (Dashboard shell and routing)
+stopped_at: Completed 02-03-PLAN.md
+last_updated: "2026-05-28T01:08:00Z"
+last_activity: 2026-05-28 — Completed Plan 02-03 (MetricsGrid and AnalystSentiment)
 progress:
   total_phases: 4
   completed_phases: 1
@@ -21,14 +21,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-05-20)
 
 **Core value:** Enter a ticker and see the full picture in one place — price, metrics, analyst sentiment, and an AI-generated bull/bear analysis — without bouncing between tabs.
-**Current focus:** Phase 2 — Dashboard UI (Plan 02-01 complete, stub architecture in place)
+**Current focus:** Phase 2 — Dashboard UI (Plans 02-01 through 02-04 complete — all stub components replaced)
 
 ## Current Position
 
 Phase: 2 of 4 (Dashboard UI)
-Plan: 1 of 4 in current phase
+Plan: 3 of 4 in current phase
 Status: In Progress
-Last activity: 2026-05-28 — Completed Plan 02-01 (Dashboard shell and routing)
+Last activity: 2026-05-28 — Completed Plan 02-03 (MetricsGrid and AnalystSentiment)
 
 Progress: [██████████] 100%
 
@@ -55,6 +55,8 @@ Progress: [██████████] 100%
 
 | Phase 01-foundation P04 | 5 min | 1 tasks | 1 files |
 | Phase 02-dashboard-ui P01 | 4 min | 2 tasks | 9 files |
+| Phase 02-dashboard-ui P02 | — | 1 tasks | 2 files |
+| Phase 02-dashboard-ui P03 | 3 min | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -83,6 +85,9 @@ Recent decisions affecting current work:
 - [Phase 02 P01]: isValidTickerFormat check synchronous before JSX return — ensures real 404 HTTP status not soft-404
 - [Phase 02 P01]: Server components use async/await on promise; client components (PriceChart, AnalystSentiment) use React use() hook
 - [Phase 02 P01]: buildStockPayload uses Promise.all not Promise.allSettled — each fetch* already returns null on failure
+- [Phase 02 P03]: MetricsGrid getAvgVolume() helper pattern for FinnhubMetrics [key: string] index signature field access without inline casts
+- [Phase 02 P03]: Recharts v3 Tooltip formatter changed ValueType to ValueType|undefined — remove explicit number annotation, infer type; cast name as string
+- [Phase 02 P03]: AnalystSentiment combines strongBuy+buy=Buy, strongSell+sell=Sell for simplified 3-slice donut
 
 ### Pending Todos
 
@@ -98,6 +103,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-05-28T01:01:45Z
-Stopped at: Completed 02-01-PLAN.md
+Last session: 2026-05-28T01:08:00Z
+Stopped at: Completed 02-03-PLAN.md
 Resume file: None

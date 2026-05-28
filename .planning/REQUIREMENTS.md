@@ -48,9 +48,9 @@
 
 ### Key Metrics Grid
 
-- [ ] **METR-01**: Metrics grid displays 8 cards: P/E Ratio, EPS (TTM), 52-Week High, 52-Week Low, Beta, Dividend Yield, Day Volume, Avg Volume
-- [ ] **METR-02**: Each metric card includes a plain-English one-line explanation of what the number means (e.g., "Investors pay $28.40 for every $1 of earnings")
-- [ ] **METR-03**: Missing metric values (null/undefined from Finnhub) display as "—" rather than 0 or crashing
+- [x] **METR-01**: Metrics grid displays 8 cards: P/E Ratio, EPS (TTM), 52-Week High, 52-Week Low, Beta, Dividend Yield, Day Volume, Avg Volume
+- [x] **METR-02**: Each metric card includes a plain-English one-line explanation of what the number means (e.g., "Investors pay $28.40 for every $1 of earnings")
+- [x] **METR-03**: Missing metric values (null/undefined from Finnhub) display as "—" rather than 0 or crashing
 
 ### AI Analysis
 
@@ -72,10 +72,10 @@
 
 ### Analyst Sentiment
 
-- [ ] **SENT-01**: Analyst sentiment section displays buy/hold/sell breakdown from Finnhub recommendations using a Recharts donut or horizontal bar chart
-- [ ] **SENT-02**: Chart is color-coded: green for Buy, yellow for Hold, red for Sell
-- [ ] **SENT-03**: Plain-English summary displayed below chart: "Of [N] analysts covering this stock, [X] say Buy, [Y] say Hold, and [Z] say Sell."
-- [ ] **SENT-04**: Section shows most recent month's data only
+- [x] **SENT-01**: Analyst sentiment section displays buy/hold/sell breakdown from Finnhub recommendations using a Recharts donut or horizontal bar chart
+- [x] **SENT-02**: Chart is color-coded: green for Buy, yellow for Hold, red for Sell
+- [x] **SENT-03**: Plain-English summary displayed below chart: "Of [N] analysts covering this stock, [X] say Buy, [Y] say Hold, and [Z] say Sell."
+- [x] **SENT-04**: Section shows most recent month's data only
 
 ### Earnings Snapshot
 
@@ -157,13 +157,13 @@
 | CHART-06 | Phase 2: Dashboard UI | Pending |
 | CHART-07 | Phase 2: Dashboard UI | Pending |
 | CHART-08 | Phase 2: Dashboard UI | Pending |
-| METR-01 | Phase 2: Dashboard UI | Pending |
-| METR-02 | Phase 2: Dashboard UI | Pending |
-| METR-03 | Phase 2: Dashboard UI | Pending |
-| SENT-01 | Phase 2: Dashboard UI | Pending |
-| SENT-02 | Phase 2: Dashboard UI | Pending |
-| SENT-03 | Phase 2: Dashboard UI | Pending |
-| SENT-04 | Phase 2: Dashboard UI | Pending |
+| METR-01 | Phase 2: Dashboard UI | Complete |
+| METR-02 | Phase 2: Dashboard UI | Complete |
+| METR-03 | Phase 2: Dashboard UI | Complete |
+| SENT-01 | Phase 2: Dashboard UI | Complete |
+| SENT-02 | Phase 2: Dashboard UI | Complete |
+| SENT-03 | Phase 2: Dashboard UI | Complete |
+| SENT-04 | Phase 2: Dashboard UI | Complete |
 | EARN-01 | Phase 2: Dashboard UI | Pending |
 | EARN-02 | Phase 2: Dashboard UI | Pending |
 | EARN-03 | Phase 2: Dashboard UI | Pending |

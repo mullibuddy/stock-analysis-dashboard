@@ -51,9 +51,9 @@ Plans:
 
 Plans:
 - [x] 02-01-PLAN.md — Landing page and dashboard shell (ticker form, `/dashboard/[ticker]` route, Suspense orchestrator, stub components, desktop grid layout)
-- [ ] 02-02-PLAN.md — Hero bar and price chart (hero data display, Recharts AreaChart with null guard, time range toggle, gradient fill, tooltip, 52W reference lines)
-- [ ] 02-03-PLAN.md — Metrics grid and analyst sentiment (8 metric cards with explanations, Recharts PieChart donut with buy/hold/sell colors)
-- [ ] 02-04-PLAN.md — Earnings snapshot and news feed (4-quarter EPS table with badges, 5-article news feed with AI summary placeholders)
+- [x] 02-02-PLAN.md — Hero bar and price chart (hero data display, Recharts AreaChart with null guard, time range toggle, gradient fill, tooltip, 52W reference lines)
+- [x] 02-03-PLAN.md — Metrics grid and analyst sentiment (8 metric cards with explanations, Recharts PieChart donut with buy/hold/sell colors)
+- [x] 02-04-PLAN.md — Earnings snapshot and news feed (4-quarter EPS table with badges, 5-article news feed with AI summary placeholders)
 
 ### Phase 3: AI Integration
 **Goal**: The AI analysis section streams a structured Claude response in real time — bull case, bear case, verdict, and news summaries appear progressively as Claude generates them, the client state machine handles every state correctly, and the section degrades gracefully if Claude fails
@@ -97,6 +97,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 4/4 | Complete    | 2026-05-21 |
-| 2. Dashboard UI | 1/4 | In Progress | - |
+| 2. Dashboard UI | 4/4 | Complete    | 2026-05-28 |
 | 3. AI Integration | 0/3 | Not started | - |
 | 4. Polish & Production | 0/3 | Not started | - |
