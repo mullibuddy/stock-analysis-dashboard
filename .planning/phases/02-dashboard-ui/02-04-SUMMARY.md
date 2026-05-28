@@ -71,7 +71,7 @@ Each task was committed atomically:
 1. **Task 1: EarningsSnapshot — 4-quarter EPS table with Beat/Miss/Met badges** - `1950f47` (feat)
 2. **Task 2: NewsFeed — 5-article list with headline, source, date, link, and AI summary placeholder** - `2c42e04` (feat)
 
-**Plan metadata:** TBD — added after final commit
+**Plan metadata:** `05ea110` (docs: complete plan)
 
 ## Files Created/Modified
 - `src/components/dashboard/EarningsSnapshot.tsx` - Server Component; 4-quarter earnings display with Beat/Miss/Met badges, earnings-soon indicator, null guard when no data
