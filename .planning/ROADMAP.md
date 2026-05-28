@@ -29,13 +29,13 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Finnhub returning zero for price (market closed) produces a payload with `price: 0` and a flag — not an uncaught error
   4. TypeScript compiles with zero errors across all type definitions and library functions
   5. No API keys appear in any client-side bundle — confirmed by inspecting compiled output
-**Plans**: TBD
+**Plans**: 4 plans
 
 Plans:
-- [x] 01-01: Project scaffold — Next.js 14 App Router, TypeScript, Tailwind CSS v3, Recharts, Anthropic SDK, environment variables
-- [x] 01-02: TypeScript types and Finnhub API library — all 7 endpoint types, typed fetch functions, null/zero handling
-- [x] 01-03: Data API route — `/api/stock-data` with Promise.allSettled, ticker validation, cache: no-store, unified payload shape
-- [x] 01-04: AI route skeleton — `/api/ai-analysis` stub that accepts payload and returns placeholder (wired fully in Phase 3)
+- [x] 01-01-PLAN.md — Project scaffold (Next.js 14, TypeScript, Tailwind v3, Recharts, Anthropic SDK, env vars)
+- [x] 01-02-PLAN.md — TypeScript types and Finnhub API library (all 7 endpoint types, typed fetch functions, null/zero handling)
+- [x] 01-03-PLAN.md — Data API route (`/api/stock-data` with Promise.allSettled, ticker validation, unified payload)
+- [x] 01-04-PLAN.md — AI route skeleton (`/api/ai-analysis` stub, wired fully in Phase 3)
 
 ### Phase 2: Dashboard UI
 **Goal**: Every visual section of the dashboard renders correctly against real Finnhub data — hero bar, price chart with time toggles, metrics grid, analyst sentiment, earnings snapshot, and news feed all display, handle missing data gracefully, and compose into the correct desktop layout
@@ -47,13 +47,13 @@ Plans:
   3. The metrics grid shows all 8 cards (P/E, EPS, 52W High, 52W Low, Beta, Dividend Yield, Day Volume, Avg Volume) with plain-English explanations; any null value renders as "—" not 0 or blank
   4. Analyst sentiment chart and earnings snapshot render correctly — sentiment shows buy/hold/sell counts with colors and plain-English summary; earnings shows 4 quarters with Beat/Miss/Met badges
   5. News feed shows up to 5 articles with headline, source, date, and link; placeholder text for AI summary shown (real summaries arrive in Phase 3); fewer than 5 articles degrades gracefully
-**Plans**: TBD
+**Plans**: 4 plans
 
 Plans:
-- [ ] 02-01: Landing page and dashboard shell — `/` ticker input form, `/dashboard/[ticker]` dynamic route, desktop grid layout, Suspense wrappers
-- [ ] 02-02: Hero bar and price chart — hero data display, Recharts line chart with time range toggle, color logic, gradient fill, tooltip, 52W reference lines, `"use client"` directive
-- [ ] 02-03: Metrics grid and analyst sentiment — 8 metric cards with explanations, null handling, Recharts sentiment chart with color coding and plain-English summary
-- [ ] 02-04: Earnings snapshot and news feed — 4-quarter earnings with badges, earnings-soon indicator, 5-article news feed with graceful degradation
+- [ ] 02-01-PLAN.md — Landing page and dashboard shell (ticker form, `/dashboard/[ticker]` route, Suspense orchestrator, stub components, desktop grid layout)
+- [ ] 02-02-PLAN.md — Hero bar and price chart (hero data display, Recharts AreaChart with null guard, time range toggle, gradient fill, tooltip, 52W reference lines)
+- [ ] 02-03-PLAN.md — Metrics grid and analyst sentiment (8 metric cards with explanations, Recharts PieChart donut with buy/hold/sell colors)
+- [ ] 02-04-PLAN.md — Earnings snapshot and news feed (4-quarter EPS table with badges, 5-article news feed with AI summary placeholders)
 
 ### Phase 3: AI Integration
 **Goal**: The AI analysis section streams a structured Claude response in real time — bull case, bear case, verdict, and news summaries appear progressively as Claude generates them, the client state machine handles every state correctly, and the section degrades gracefully if Claude fails
