@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 02-03-PLAN.md
-last_updated: "2026-05-28T01:08:00Z"
+stopped_at: Completed 02-04-PLAN.md
+last_updated: "2026-05-28T01:12:15.436Z"
 last_activity: 2026-05-28 — Completed Plan 02-03 (MetricsGrid and AnalystSentiment)
 progress:
   total_phases: 4
   completed_phases: 1
-  total_plans: 4
-  completed_plans: 4
+  total_plans: 8
+  completed_plans: 7
   percent: 100
 ---
 
@@ -57,6 +57,7 @@ Progress: [██████████] 100%
 | Phase 02-dashboard-ui P01 | 4 min | 2 tasks | 9 files |
 | Phase 02-dashboard-ui P02 | — | 1 tasks | 2 files |
 | Phase 02-dashboard-ui P03 | 3 min | 2 tasks | 2 files |
+| Phase 02 P04 | 6 | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -88,6 +89,9 @@ Recent decisions affecting current work:
 - [Phase 02 P03]: MetricsGrid getAvgVolume() helper pattern for FinnhubMetrics [key: string] index signature field access without inline casts
 - [Phase 02 P03]: Recharts v3 Tooltip formatter changed ValueType to ValueType|undefined — remove explicit number annotation, infer type; cast name as string
 - [Phase 02 P03]: AnalystSentiment combines strongBuy+buy=Buy, strongSell+sell=Sell for simplified 3-slice donut
+- [Phase 02-04]: EarningsSnapshot returns null when earnings array absent — prevents broken layout for ETFs with no earnings
+- [Phase 02-04]: NewsFeed renders empty-state section (not null) when news absent — preserves layout rhythm
+- [Phase 02-04]: Beat/Miss EPS badge threshold at ±1% to avoid false signals from floating-point rounding
 
 ### Pending Todos
 
@@ -103,6 +107,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-05-28T01:08:00Z
-Stopped at: Completed 02-03-PLAN.md
+Last session: 2026-05-28T01:12:15.434Z
+Stopped at: Completed 02-04-PLAN.md
 Resume file: None

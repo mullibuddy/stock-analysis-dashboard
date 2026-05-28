@@ -79,18 +79,18 @@
 
 ### Earnings Snapshot
 
-- [ ] **EARN-01**: Earnings snapshot displays last 4 quarters with quarter label, expected EPS, and actual EPS
-- [ ] **EARN-02**: Each quarter shows a Beat / Miss / Met badge — green for beat, red for miss, gray for met
-- [ ] **EARN-03**: If earnings are within 30 days, a badge shows "Earnings in X days"
-- [ ] **EARN-04**: Section is hidden gracefully if no earnings data is available (no broken layout or empty state)
+- [x] **EARN-01**: Earnings snapshot displays last 4 quarters with quarter label, expected EPS, and actual EPS
+- [x] **EARN-02**: Each quarter shows a Beat / Miss / Met badge — green for beat, red for miss, gray for met
+- [x] **EARN-03**: If earnings are within 30 days, a badge shows "Earnings in X days"
+- [x] **EARN-04**: Section is hidden gracefully if no earnings data is available (no broken layout or empty state)
 
 ### News Feed
 
-- [ ] **NEWS-01**: News feed displays 5 most recent news items from Finnhub (last 30 days)
-- [ ] **NEWS-02**: Each news card shows: headline (truncated to 2 lines), source name, publication date, and AI-generated one-sentence summary
-- [ ] **NEWS-03**: Each news card links to the full article (opens in new tab)
-- [ ] **NEWS-04**: If fewer than 5 articles exist, shows "No recent news found" gracefully — no layout break
-- [ ] **NEWS-05**: News summaries come from the Claude AI analysis call (not a separate API call)
+- [x] **NEWS-01**: News feed displays 5 most recent news items from Finnhub (last 30 days)
+- [x] **NEWS-02**: Each news card shows: headline (truncated to 2 lines), source name, publication date, and AI-generated one-sentence summary
+- [x] **NEWS-03**: Each news card links to the full article (opens in new tab)
+- [x] **NEWS-04**: If fewer than 5 articles exist, shows "No recent news found" gracefully — no layout break
+- [x] **NEWS-05**: News summaries come from the Claude AI analysis call (not a separate API call)
 
 ### UX & Polish
 
@@ -164,15 +164,15 @@
 | SENT-02 | Phase 2: Dashboard UI | Complete |
 | SENT-03 | Phase 2: Dashboard UI | Complete |
 | SENT-04 | Phase 2: Dashboard UI | Complete |
-| EARN-01 | Phase 2: Dashboard UI | Pending |
-| EARN-02 | Phase 2: Dashboard UI | Pending |
-| EARN-03 | Phase 2: Dashboard UI | Pending |
-| EARN-04 | Phase 2: Dashboard UI | Pending |
-| NEWS-01 | Phase 2: Dashboard UI | Pending |
-| NEWS-02 | Phase 2: Dashboard UI | Pending |
-| NEWS-03 | Phase 2: Dashboard UI | Pending |
-| NEWS-04 | Phase 2: Dashboard UI | Pending |
-| NEWS-05 | Phase 2: Dashboard UI | Pending |
+| EARN-01 | Phase 2: Dashboard UI | Complete |
+| EARN-02 | Phase 2: Dashboard UI | Complete |
+| EARN-03 | Phase 2: Dashboard UI | Complete |
+| EARN-04 | Phase 2: Dashboard UI | Complete |
+| NEWS-01 | Phase 2: Dashboard UI | Complete |
+| NEWS-02 | Phase 2: Dashboard UI | Complete |
+| NEWS-03 | Phase 2: Dashboard UI | Complete |
+| NEWS-04 | Phase 2: Dashboard UI | Complete |
+| NEWS-05 | Phase 2: Dashboard UI | Complete |
 | AI-01 | Phase 3: AI Integration | Pending |
 | AI-02 | Phase 3: AI Integration | Pending |
 | AI-03 | Phase 3: AI Integration | Pending |
