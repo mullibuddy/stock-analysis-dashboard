@@ -3,9 +3,9 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 01-04-PLAN.md
-last_updated: "2026-05-21T17:55:24.704Z"
-last_activity: 2026-05-21 — Completed Plan 01-04 (AI analysis route stub)
+stopped_at: Completed 02-01-PLAN.md
+last_updated: "2026-05-28T01:01:45Z"
+last_activity: 2026-05-28 — Completed Plan 02-01 (Dashboard shell and routing)
 progress:
   total_phases: 4
   completed_phases: 1
@@ -21,14 +21,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-05-20)
 
 **Core value:** Enter a ticker and see the full picture in one place — price, metrics, analyst sentiment, and an AI-generated bull/bear analysis — without bouncing between tabs.
-**Current focus:** Phase 2 — Dashboard UI (Phase 1 complete)
+**Current focus:** Phase 2 — Dashboard UI (Plan 02-01 complete, stub architecture in place)
 
 ## Current Position
 
-Phase: 1 of 4 (Foundation)
-Plan: 4 of 4 in current phase
+Phase: 2 of 4 (Dashboard UI)
+Plan: 1 of 4 in current phase
 Status: In Progress
-Last activity: 2026-05-21 — Completed Plan 01-04 (AI analysis route stub)
+Last activity: 2026-05-28 — Completed Plan 02-01 (Dashboard shell and routing)
 
 Progress: [██████████] 100%
 
@@ -45,6 +45,7 @@ Progress: [██████████] 100%
 |-------|-------|-------|----------|
 | 01 P01 | 1 | 18 min | 18 min |
 | 01 P02 | 1 | 1 min | 1 min |
+| 02 P01 | 2 | 4 min | 2 min |
 
 **Recent Trend:**
 - Last 5 plans: 18 min, 1 min
@@ -53,6 +54,7 @@ Progress: [██████████] 100%
 *Updated after each plan completion*
 
 | Phase 01-foundation P04 | 5 min | 1 tasks | 1 files |
+| Phase 02-dashboard-ui P01 | 4 min | 2 tasks | 9 files |
 
 ## Accumulated Context
 
@@ -77,6 +79,10 @@ Recent decisions affecting current work:
 - [Phase 01 P03]: Candles null on free Finnhub tier (API returns error object) — Phase 2 price chart must handle null gracefully
 - [Phase 01 P03]: 133 total metric fields from Finnhub; [key: string] index signature in FinnhubMetrics.metric is correct
 - [Phase 01 P03]: FAKEXXXX returns 400 (8 chars fails regex) not 404 — 404 path confirmed via FAKEX (valid format, unknown ticker)
+- [Phase 02 P01]: Promise passed un-awaited from DashboardPage to Suspense children — enables parallel streaming without waterfall
+- [Phase 02 P01]: isValidTickerFormat check synchronous before JSX return — ensures real 404 HTTP status not soft-404
+- [Phase 02 P01]: Server components use async/await on promise; client components (PriceChart, AnalystSentiment) use React use() hook
+- [Phase 02 P01]: buildStockPayload uses Promise.all not Promise.allSettled — each fetch* already returns null on failure
 
 ### Pending Todos
 
@@ -92,6 +98,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-05-21T17:44:44.718Z
-Stopped at: Completed 01-04-PLAN.md
+Last session: 2026-05-28T01:01:45Z
+Stopped at: Completed 02-01-PLAN.md
 Resume file: None

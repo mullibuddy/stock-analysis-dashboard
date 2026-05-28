@@ -50,7 +50,7 @@ Plans:
 **Plans**: 4 plans
 
 Plans:
-- [ ] 02-01-PLAN.md — Landing page and dashboard shell (ticker form, `/dashboard/[ticker]` route, Suspense orchestrator, stub components, desktop grid layout)
+- [x] 02-01-PLAN.md — Landing page and dashboard shell (ticker form, `/dashboard/[ticker]` route, Suspense orchestrator, stub components, desktop grid layout)
 - [ ] 02-02-PLAN.md — Hero bar and price chart (hero data display, Recharts AreaChart with null guard, time range toggle, gradient fill, tooltip, 52W reference lines)
 - [ ] 02-03-PLAN.md — Metrics grid and analyst sentiment (8 metric cards with explanations, Recharts PieChart donut with buy/hold/sell colors)
 - [ ] 02-04-PLAN.md — Earnings snapshot and news feed (4-quarter EPS table with badges, 5-article news feed with AI summary placeholders)
@@ -97,6 +97,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 4/4 | Complete    | 2026-05-21 |
-| 2. Dashboard UI | 0/4 | Not started | - |
+| 2. Dashboard UI | 1/4 | In Progress | - |
 | 3. AI Integration | 0/3 | Not started | - |
 | 4. Polish & Production | 0/3 | Not started | - |

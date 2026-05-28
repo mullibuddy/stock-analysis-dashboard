@@ -23,10 +23,10 @@
 
 ### Dashboard Shell
 
-- [ ] **DASH-01**: Landing page (`/`) renders a ticker input form that navigates to `/dashboard/[ticker]` on submit
-- [ ] **DASH-02**: Dynamic route `/dashboard/[ticker]` validates the ticker and renders the full dashboard layout
-- [ ] **DASH-03**: Desktop layout matches spec: Hero (full width), Chart (60%) + Metrics (40%), AI Bull | AI Bear (50/50), AI Verdict (full width), Analyst (40%) + Earnings (60%), News (full width)
-- [ ] **DASH-04**: All Finnhub data is fetched as a promise (not awaited) at the page level and passed to Suspense-wrapped child sections
+- [x] **DASH-01**: Landing page (`/`) renders a ticker input form that navigates to `/dashboard/[ticker]` on submit
+- [x] **DASH-02**: Dynamic route `/dashboard/[ticker]` validates the ticker and renders the full dashboard layout
+- [x] **DASH-03**: Desktop layout matches spec: Hero (full width), Chart (60%) + Metrics (40%), AI Bull | AI Bear (50/50), AI Verdict (full width), Analyst (40%) + Earnings (60%), News (full width)
+- [x] **DASH-04**: All Finnhub data is fetched as a promise (not awaited) at the page level and passed to Suspense-wrapped child sections
 
 ### Hero Bar
 
@@ -141,10 +141,10 @@
 | DATA-03 | Phase 1: Foundation | Complete |
 | DATA-04 | Phase 1: Foundation | Pending |
 | DATA-05 | Phase 1: Foundation | Complete |
-| DASH-01 | Phase 2: Dashboard UI | Pending |
-| DASH-02 | Phase 2: Dashboard UI | Pending |
-| DASH-03 | Phase 2: Dashboard UI | Pending |
-| DASH-04 | Phase 2: Dashboard UI | Pending |
+| DASH-01 | Phase 2: Dashboard UI | Complete |
+| DASH-02 | Phase 2: Dashboard UI | Complete |
+| DASH-03 | Phase 2: Dashboard UI | Complete |
+| DASH-04 | Phase 2: Dashboard UI | Complete |
 | HERO-01 | Phase 2: Dashboard UI | Pending |
 | HERO-02 | Phase 2: Dashboard UI | Pending |
 | HERO-03 | Phase 2: Dashboard UI | Pending |
