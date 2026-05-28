@@ -25,26 +25,26 @@
 
 - [x] **DASH-01**: Landing page (`/`) renders a ticker input form that navigates to `/dashboard/[ticker]` on submit
 - [x] **DASH-02**: Dynamic route `/dashboard/[ticker]` validates the ticker and renders the full dashboard layout
-- [x] **DASH-03**: Desktop layout matches spec: Hero (full width), Chart (60%) + Metrics (40%), AI Bull | AI Bear (50/50), AI Verdict (full width), Analyst (40%) + Earnings (60%), News (full width)
+- [ ] **DASH-03**: Desktop layout matches spec: Hero (full width), Chart (60%) + Metrics (40%), AI Bull | AI Bear (50/50), AI Verdict (full width), Analyst (40%) + Earnings (60%), News (full width) — AI rows complete in Phase 3
 - [x] **DASH-04**: All Finnhub data is fetched as a promise (not awaited) at the page level and passed to Suspense-wrapped child sections
 
 ### Hero Bar
 
-- [ ] **HERO-01**: Hero bar displays company logo, name, ticker symbol, exchange badge (NYSE/NASDAQ), and last updated timestamp
-- [ ] **HERO-02**: Current price displayed large and prominent with tabular/monospace figures
-- [ ] **HERO-03**: Day change shown in both dollars and percentage — green (#10B981) if positive, red (#F43F5E) if negative
-- [ ] **HERO-04**: Market cap displayed in hero bar
+- [x] **HERO-01**: Hero bar displays company logo, name, ticker symbol, exchange badge (NYSE/NASDAQ), and last updated timestamp
+- [x] **HERO-02**: Current price displayed large and prominent with tabular/monospace figures
+- [x] **HERO-03**: Day change shown in both dollars and percentage — green (#10B981) if positive, red (#F43F5E) if negative
+- [x] **HERO-04**: Market cap displayed in hero bar
 
 ### Price Chart
 
-- [ ] **CHART-01**: Line chart renders historical closing prices using Recharts with fixed pixel height (not percentage — avoids 0px prod build bug)
-- [ ] **CHART-02**: Default view is 1 month of daily closing prices
-- [ ] **CHART-03**: Time range toggle (1W / 1M / 3M / 6M / 1Y) updates the chart data on selection
-- [ ] **CHART-04**: Chart line is green when current price is above the period open price, red when below
-- [ ] **CHART-05**: Subtle gradient fill rendered under the chart line
-- [ ] **CHART-06**: Hover tooltip shows date and closing price
-- [ ] **CHART-07**: 52-week high and low displayed as reference lines on the chart
-- [ ] **CHART-08**: All Recharts components use `"use client"` directive
+- [x] **CHART-01**: Line chart renders historical closing prices using Recharts with fixed pixel height (not percentage — avoids 0px prod build bug)
+- [x] **CHART-02**: Default view is 1 month of daily closing prices
+- [x] **CHART-03**: Time range toggle (1W / 1M / 3M / 6M / 1Y) updates the chart data on selection
+- [x] **CHART-04**: Chart line is green when current price is above the period open price, red when below
+- [x] **CHART-05**: Subtle gradient fill rendered under the chart line
+- [x] **CHART-06**: Hover tooltip shows date and closing price
+- [x] **CHART-07**: 52-week high and low displayed as reference lines on the chart
+- [x] **CHART-08**: All Recharts components use `"use client"` directive
 
 ### Key Metrics Grid
 
@@ -87,10 +87,10 @@
 ### News Feed
 
 - [x] **NEWS-01**: News feed displays 5 most recent news items from Finnhub (last 30 days)
-- [x] **NEWS-02**: Each news card shows: headline (truncated to 2 lines), source name, publication date, and AI-generated one-sentence summary
+- [ ] **NEWS-02**: Each news card shows: headline (truncated to 2 lines), source name, publication date, and AI-generated one-sentence summary — AI summary injected in Phase 3; placeholder slot in place
 - [x] **NEWS-03**: Each news card links to the full article (opens in new tab)
 - [x] **NEWS-04**: If fewer than 5 articles exist, shows "No recent news found" gracefully — no layout break
-- [x] **NEWS-05**: News summaries come from the Claude AI analysis call (not a separate API call)
+- [ ] **NEWS-05**: News summaries come from the Claude AI analysis call (not a separate API call) — Phase 3
 
 ### UX & Polish
 
@@ -143,20 +143,20 @@
 | DATA-05 | Phase 1: Foundation | Complete |
 | DASH-01 | Phase 2: Dashboard UI | Complete |
 | DASH-02 | Phase 2: Dashboard UI | Complete |
-| DASH-03 | Phase 2: Dashboard UI | Complete |
+| DASH-03 | Phase 2/3: Dashboard UI + AI Integration | Pending (Phase 3 AI rows) |
 | DASH-04 | Phase 2: Dashboard UI | Complete |
-| HERO-01 | Phase 2: Dashboard UI | Pending |
-| HERO-02 | Phase 2: Dashboard UI | Pending |
-| HERO-03 | Phase 2: Dashboard UI | Pending |
-| HERO-04 | Phase 2: Dashboard UI | Pending |
-| CHART-01 | Phase 2: Dashboard UI | Pending |
-| CHART-02 | Phase 2: Dashboard UI | Pending |
-| CHART-03 | Phase 2: Dashboard UI | Pending |
-| CHART-04 | Phase 2: Dashboard UI | Pending |
-| CHART-05 | Phase 2: Dashboard UI | Pending |
-| CHART-06 | Phase 2: Dashboard UI | Pending |
-| CHART-07 | Phase 2: Dashboard UI | Pending |
-| CHART-08 | Phase 2: Dashboard UI | Pending |
+| HERO-01 | Phase 2: Dashboard UI | Complete |
+| HERO-02 | Phase 2: Dashboard UI | Complete |
+| HERO-03 | Phase 2: Dashboard UI | Complete |
+| HERO-04 | Phase 2: Dashboard UI | Complete |
+| CHART-01 | Phase 2: Dashboard UI | Complete |
+| CHART-02 | Phase 2: Dashboard UI | Complete |
+| CHART-03 | Phase 2: Dashboard UI | Complete |
+| CHART-04 | Phase 2: Dashboard UI | Complete |
+| CHART-05 | Phase 2: Dashboard UI | Complete |
+| CHART-06 | Phase 2: Dashboard UI | Complete |
+| CHART-07 | Phase 2: Dashboard UI | Complete |
+| CHART-08 | Phase 2: Dashboard UI | Complete |
 | METR-01 | Phase 2: Dashboard UI | Complete |
 | METR-02 | Phase 2: Dashboard UI | Complete |
 | METR-03 | Phase 2: Dashboard UI | Complete |
@@ -169,10 +169,10 @@
 | EARN-03 | Phase 2: Dashboard UI | Complete |
 | EARN-04 | Phase 2: Dashboard UI | Complete |
 | NEWS-01 | Phase 2: Dashboard UI | Complete |
-| NEWS-02 | Phase 2: Dashboard UI | Complete |
+| NEWS-02 | Phase 2/3: Dashboard UI + AI Integration | Pending (AI summary is Phase 3) |
 | NEWS-03 | Phase 2: Dashboard UI | Complete |
 | NEWS-04 | Phase 2: Dashboard UI | Complete |
-| NEWS-05 | Phase 2: Dashboard UI | Complete |
+| NEWS-05 | Phase 3: AI Integration | Pending |
 | AI-01 | Phase 3: AI Integration | Pending |
 | AI-02 | Phase 3: AI Integration | Pending |
 | AI-03 | Phase 3: AI Integration | Pending |
