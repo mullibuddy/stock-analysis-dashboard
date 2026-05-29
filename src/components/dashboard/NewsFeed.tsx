@@ -1,3 +1,6 @@
+'use client'
+
+import { use } from 'react'
 import type { FinnhubNewsItem, StockPayload } from '@/types/stock'
 
 function formatNewsDate(unixTimestamp: number): string {
@@ -8,12 +11,14 @@ function formatNewsDate(unixTimestamp: number): string {
   })
 }
 
-export default async function NewsFeed({
+export default function NewsFeed({
   stockDataPromise,
+  summaries,
 }: {
   stockDataPromise: Promise<StockPayload>
+  summaries?: string[]
 }) {
-  const stockData = await stockDataPromise
+  const stockData = use(stockDataPromise)
 
   // NEWS-04: empty state — render section with message if no news data
   if (!stockData.news || stockData.news.length === 0) {
@@ -31,7 +36,7 @@ export default async function NewsFeed({
     <div className="rounded-lg border border-neutral-200 bg-white p-4">
       <h2 className="text-sm font-medium text-neutral-700 mb-3">Recent News</h2>
       <div className="space-y-3">
-        {articles.map((item) => (
+        {articles.map((item, i) => (
           <article
             key={item.id}
             className="border-b border-neutral-100 pb-3 last:border-0 last:pb-0"
@@ -51,8 +56,10 @@ export default async function NewsFeed({
               <span className="text-neutral-200">·</span>
               <span className="text-xs text-neutral-400">{formatNewsDate(item.datetime)}</span>
             </div>
-            {/* AI summary placeholder — Phase 3 replaces this with real AI summaries */}
-            <p className="text-xs text-neutral-400 italic">AI analysis coming in Phase 3...</p>
+            {/* AI summary — shown when available, nothing rendered if not yet generated */}
+            {summaries?.[i] && (
+              <p className="text-xs text-neutral-600">{summaries[i]}</p>
+            )}
           </article>
         ))}
       </div>
