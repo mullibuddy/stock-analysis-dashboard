@@ -38,7 +38,7 @@ export async function readStreamToString(
  */
 export function stripFencesAndParse(raw: string): AIAnalysis {
   // Strip leading ``` or ```json fence
-  let cleaned = raw
+  const cleaned = raw
     .replace(/^```(?:json)?\s*/m, '')
     .replace(/\s*```\s*$/m, '')
     .trim()
