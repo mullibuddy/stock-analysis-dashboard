@@ -23,7 +23,7 @@ export default function NewsFeed({
   // NEWS-04: empty state — render section with message if no news data
   if (!stockData.news || stockData.news.length === 0) {
     return (
-      <div className="rounded-lg border border-neutral-200 bg-white p-4">
+      <div className="rounded-lg border border-neutral-200 bg-white p-4 animate-fadeIn">
         <h2 className="text-sm font-medium text-neutral-700 mb-3">Recent News</h2>
         <p className="text-sm text-neutral-400">No recent news found for this ticker.</p>
       </div>

@@ -41,7 +41,7 @@ export default async function EarningsSnapshot({
   const earningsSoonDays = getEarningsSoonDays(stockData.earnings[0].period)
 
   return (
-    <div className="rounded-lg border border-neutral-200 bg-white p-4">
+    <div className="rounded-lg border border-neutral-200 bg-white p-4 animate-fadeIn">
       <div className="flex items-center justify-between mb-3">
         <h2 className="text-sm font-medium text-neutral-700">Earnings Snapshot</h2>
         {/* EARN-03: earnings-soon badge (rarely fires with free-tier data) */}

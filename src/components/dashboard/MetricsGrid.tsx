@@ -70,7 +70,7 @@ export default async function MetricsGrid({
   ]
 
   return (
-    <div className="rounded-lg border border-neutral-200 bg-white p-4">
+    <div className="rounded-lg border border-neutral-200 bg-white p-4 animate-fadeIn">
       <h2 className="text-sm font-medium text-neutral-700 mb-3">Key Metrics</h2>
       <div className="grid grid-cols-2 gap-3">
         {cards.map((card) => {

@@ -18,7 +18,7 @@ export default async function HeroSection({
 
   if (!stockData.profile || stockData.error) {
     return (
-      <div className="rounded-lg border border-red-100 bg-red-50 p-4 text-sm text-red-600">
+      <div className="rounded-lg border border-red-100 bg-red-50 p-4 text-sm text-red-600 animate-fadeIn">
         Unable to load data for {stockData.ticker}. Try a symbol like AAPL, TSLA, or NVDA.
       </div>
     )
@@ -28,7 +28,7 @@ export default async function HeroSection({
   const changeColor = quote && quote.d >= 0 ? 'text-[#10B981]' : 'text-[#F43F5E]'
 
   return (
-    <div className="rounded-lg border border-neutral-200 bg-white p-4 flex items-center justify-between">
+    <div className="rounded-lg border border-neutral-200 bg-white p-4 flex items-center justify-between animate-fadeIn">
       <div className="flex items-center gap-3">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img

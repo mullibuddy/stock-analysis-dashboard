@@ -59,8 +59,53 @@ function buildStockPayload(ticker: string): Promise<StockPayload> {
   })
 }
 
-// Skeleton fallbacks (inline — replaced by real skeletons in Phase 4)
-function SectionSkeleton({ height = 'h-32' }: { height?: string }) {
+// Content-shaped skeleton loaders
+function HeroSkeleton() {
+  return (
+    <div className="rounded-lg border border-neutral-200 bg-white p-4 h-24 animate-pulse">
+      <div className="flex items-center gap-3 h-full">
+        <div className="w-10 h-10 rounded bg-neutral-200" />
+        <div className="space-y-2 flex-1">
+          <div className="h-4 bg-neutral-200 rounded w-48" />
+          <div className="h-3 bg-neutral-100 rounded w-32" />
+        </div>
+        <div className="space-y-2 text-right">
+          <div className="h-8 bg-neutral-200 rounded w-24 ml-auto" />
+          <div className="h-3 bg-neutral-100 rounded w-16 ml-auto" />
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function ChartSkeleton() {
+  return (
+    <div className="rounded-lg border border-neutral-200 bg-white p-4 h-80 animate-pulse">
+      <div className="h-3 bg-neutral-200 rounded w-24 mb-4" />
+      <div className="relative h-2 rounded-full bg-neutral-200 my-8 mx-4" />
+      <div className="flex justify-between mt-10 mx-4">
+        <div className="h-3 bg-neutral-100 rounded w-20" />
+        <div className="h-3 bg-neutral-200 rounded w-16" />
+        <div className="h-3 bg-neutral-100 rounded w-20" />
+      </div>
+    </div>
+  )
+}
+
+function MetricsSkeleton() {
+  return (
+    <div className="rounded-lg border border-neutral-200 bg-white p-4 h-80 animate-pulse">
+      <div className="h-3 bg-neutral-200 rounded w-24 mb-4" />
+      <div className="grid grid-cols-2 gap-3">
+        {Array.from({ length: 8 }).map((_, i) => (
+          <div key={i} className="h-14 bg-neutral-100 rounded" />
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function BlockSkeleton({ height = 'h-48' }: { height?: string }) {
   return <div className={`${height} rounded-lg bg-neutral-100 animate-pulse`} />
 }
 
@@ -78,10 +123,10 @@ async function AIAndNewsWrapper({
   // Row 5: Analyst + Earnings — server components rendered here, passed as ReactNode
   const analystAndEarningsRow = (
     <div className="grid grid-cols-[2fr_3fr] gap-6">
-      <Suspense fallback={<SectionSkeleton height="h-64" />}>
+      <Suspense fallback={<BlockSkeleton height="h-64" />}>
         <AnalystSentiment stockDataPromise={stockDataPromise} />
       </Suspense>
-      <Suspense fallback={<SectionSkeleton height="h-64" />}>
+      <Suspense fallback={<BlockSkeleton height="h-64" />}>
         <EarningsSnapshot stockDataPromise={stockDataPromise} />
       </Suspense>
     </div>
@@ -115,16 +160,16 @@ export default async function DashboardPage({
   return (
     <main className="max-w-7xl mx-auto px-4 py-6 space-y-6">
       {/* Row 1: Hero — full width */}
-      <Suspense fallback={<SectionSkeleton height="h-24" />}>
+      <Suspense fallback={<HeroSkeleton />}>
         <HeroSection stockDataPromise={stockDataPromise} />
       </Suspense>
 
       {/* Row 2: Chart (60%) | Metrics (40%) */}
       <div className="grid grid-cols-[3fr_2fr] gap-6">
-        <Suspense fallback={<SectionSkeleton height="h-80" />}>
+        <Suspense fallback={<ChartSkeleton />}>
           <PriceChart stockDataPromise={stockDataPromise} />
         </Suspense>
-        <Suspense fallback={<SectionSkeleton height="h-80" />}>
+        <Suspense fallback={<MetricsSkeleton />}>
           <MetricsGrid stockDataPromise={stockDataPromise} />
         </Suspense>
       </div>
@@ -133,7 +178,7 @@ export default async function DashboardPage({
           AIAndNewsWrapper awaits stockData on the server, then renders the client
           AIAndNewsBlock which holds summaries state and places all three sections
           in the correct order per DASH-03 spec. */}
-      <Suspense fallback={<SectionSkeleton height="h-96" />}>
+      <Suspense fallback={<BlockSkeleton height="h-96" />}>
         <AIAndNewsWrapper stockDataPromise={stockDataPromise} />
       </Suspense>
     </main>

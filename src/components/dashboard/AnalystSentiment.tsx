@@ -31,7 +31,7 @@ export default function AnalystSentiment({
 
   if (!stockData.recommendations || stockData.recommendations.length === 0) {
     return (
-      <div className="rounded-lg border border-neutral-200 bg-white p-4">
+      <div className="rounded-lg border border-neutral-200 bg-white p-4 animate-fadeIn">
         <h2 className="text-sm font-medium text-neutral-700 mb-3">Analyst Sentiment</h2>
         <p className="text-sm text-neutral-400">No analyst data available.</p>
       </div>
