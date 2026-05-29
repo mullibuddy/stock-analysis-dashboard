@@ -1,6 +1,6 @@
 import { formatMetric } from '@/lib/utils'
 import type { StockPayload } from '@/types/stock'
-import { computeRangePosition, computePctFromLow, computePctFromHigh } from './PriceChart'
+import { computeRangePosition, computePctFromLow, computePctFromHigh } from '@/lib/range-utils'
 
 type MetricFormat = 'currency' | 'percent' | 'number'
 
