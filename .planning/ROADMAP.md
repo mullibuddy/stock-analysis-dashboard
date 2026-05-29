@@ -65,12 +65,12 @@ Plans:
   3. News feed cards update from placeholder to Claude-generated one-sentence summaries once the stream completes
   4. Typing an invalid prompt or receiving a malformed Claude response does not crash the page — AI section shows an error with retry button; rest of dashboard remains functional
   5. The disclaimer "AI-generated analysis for informational purposes only. Not financial advice." is visible below the analysis
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 03-01: Claude streaming route — `/api/ai-analysis` full implementation with structured JSON prompt, `max_tokens: 2048`, ReadableStream response, prompt tested in isolation first
-- [ ] 03-02: Client AI section — stream consumer with JSON fence-stripping, try/catch fallback, state machine (`idle | analyzing | streaming | complete | error`), animated status messages, trigger after Finnhub data resolves
-- [ ] 03-03: AI display components — bull case panel (green), bear case panel (red), verdict section, news summary injection, disclaimer
+- [ ] 03-01-PLAN.md — Streaming route and parser (vitest install, parse-ai.ts module, route stub replaced with anthropic.messages.stream().toReadableStream())
+- [ ] 03-02-PLAN.md — AI display components and state machine (AIBullCase, AIBearCase, AIVerdict, AIAnalysisSection with 5-state machine and stream consumer)
+- [ ] 03-03-PLAN.md — Dashboard wiring and news summary injection (AIAndNewsBlock wrapper, dashboard layout updated, NewsFeed accepts summaries prop, human verification checkpoint)
 
 ### Phase 4: Polish & Production
 **Goal**: The dashboard is demo-ready — progressive section fade-in, skeleton loaders, graceful error states for every failure mode, mobile-responsive single-column layout, market-closed detection, and a clean production build with no Recharts height bugs or missing `"use client"` directives
@@ -97,6 +97,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 4/4 | Complete    | 2026-05-21 |
-| 2. Dashboard UI | 3/4 | In Progress|  |
+| 2. Dashboard UI | 4/4 | Complete | 2026-05-28 |
 | 3. AI Integration | 0/3 | Not started | - |
 | 4. Polish & Production | 0/3 | Not started | - |
