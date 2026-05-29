@@ -16,7 +16,7 @@ import PriceChart from '@/components/dashboard/PriceChart'
 import MetricsGrid from '@/components/dashboard/MetricsGrid'
 import AnalystSentiment from '@/components/dashboard/AnalystSentiment'
 import EarningsSnapshot from '@/components/dashboard/EarningsSnapshot'
-import NewsFeed from '@/components/dashboard/NewsFeed'
+import AIAndNewsBlock from '@/components/dashboard/AIAndNewsBlock'
 
 function buildStockPayload(ticker: string): Promise<StockPayload> {
   return Promise.all([
@@ -64,6 +64,38 @@ function SectionSkeleton({ height = 'h-32' }: { height?: string }) {
   return <div className={`${height} rounded-lg bg-neutral-100 animate-pulse`} />
 }
 
+// Server wrapper: awaits stockDataPromise then renders client AIAndNewsBlock.
+// Passes the analyst+earnings row as a prop so the client component can place it
+// in the correct position (between AI rows and news feed) without breaking server
+// component isolation.
+async function AIAndNewsWrapper({
+  stockDataPromise,
+}: {
+  stockDataPromise: Promise<StockPayload>
+}) {
+  const stockData = await stockDataPromise
+
+  // Row 5: Analyst + Earnings — server components rendered here, passed as ReactNode
+  const analystAndEarningsRow = (
+    <div className="grid grid-cols-[2fr_3fr] gap-6">
+      <Suspense fallback={<SectionSkeleton height="h-64" />}>
+        <AnalystSentiment stockDataPromise={stockDataPromise} />
+      </Suspense>
+      <Suspense fallback={<SectionSkeleton height="h-64" />}>
+        <EarningsSnapshot stockDataPromise={stockDataPromise} />
+      </Suspense>
+    </div>
+  )
+
+  return (
+    <AIAndNewsBlock
+      stockData={stockData}
+      stockDataPromise={stockDataPromise}
+      analystAndEarningsRow={analystAndEarningsRow}
+    />
+  )
+}
+
 export default async function DashboardPage({
   params,
 }: {
@@ -97,19 +129,12 @@ export default async function DashboardPage({
         </Suspense>
       </div>
 
-      {/* Row 3: Analyst Sentiment (40%) | Earnings (60%) */}
-      <div className="grid grid-cols-[2fr_3fr] gap-6">
-        <Suspense fallback={<SectionSkeleton height="h-64" />}>
-          <AnalystSentiment stockDataPromise={stockDataPromise} />
-        </Suspense>
-        <Suspense fallback={<SectionSkeleton height="h-64" />}>
-          <EarningsSnapshot stockDataPromise={stockDataPromise} />
-        </Suspense>
-      </div>
-
-      {/* Row 4: News — full width */}
-      <Suspense fallback={<SectionSkeleton height="h-48" />}>
-        <NewsFeed stockDataPromise={stockDataPromise} />
+      {/* Rows 3-6: AI Analysis → Analyst+Earnings → News Feed
+          AIAndNewsWrapper awaits stockData on the server, then renders the client
+          AIAndNewsBlock which holds summaries state and places all three sections
+          in the correct order per DASH-03 spec. */}
+      <Suspense fallback={<SectionSkeleton height="h-96" />}>
+        <AIAndNewsWrapper stockDataPromise={stockDataPromise} />
       </Suspense>
     </main>
   )
