@@ -66,7 +66,7 @@ export default async function HeroSection({
             </span>
           )}
         </div>
-        {quote && (
+        {quote && quote.d != null && quote.dp != null && (
           <div className={`text-sm font-medium tabular-nums ${changeColor}`}>
             {quote.d >= 0 ? '+' : ''}{quote.d.toFixed(2)}{' '}
             ({quote.dp >= 0 ? '+' : ''}{quote.dp.toFixed(2)}%)
