@@ -17,7 +17,7 @@ export default function Loading() {
       </div>
 
       {/* Chart + Metrics skeleton */}
-      <div className="grid grid-cols-[3fr_2fr] gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-[3fr_2fr] gap-6">
         {/* Chart skeleton — range bar shaped */}
         <div className="rounded-lg border border-neutral-200 bg-white p-4 h-80 animate-pulse">
           <div className="h-3 bg-neutral-200 rounded w-24 mb-4" />

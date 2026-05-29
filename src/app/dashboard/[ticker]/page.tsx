@@ -129,7 +129,7 @@ async function AIAndNewsWrapper({
 
   // Row 5: Analyst + Earnings — server components rendered here, passed as ReactNode
   const analystAndEarningsRow = (
-    <div className="grid grid-cols-[2fr_3fr] gap-6">
+    <div className="grid grid-cols-1 md:grid-cols-[2fr_3fr] gap-6">
       <Suspense fallback={<BlockSkeleton height="h-64" />}>
         <AnalystSentiment stockDataPromise={stockDataPromise} />
       </Suspense>
@@ -172,7 +172,7 @@ export default async function DashboardPage({
       </Suspense>
 
       {/* Row 2: Chart (60%) | Metrics (40%) */}
-      <div className="grid grid-cols-[3fr_2fr] gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-[3fr_2fr] gap-6">
         <Suspense fallback={<ChartSkeleton />}>
           <PriceChart stockDataPromise={stockDataPromise} />
         </Suspense>

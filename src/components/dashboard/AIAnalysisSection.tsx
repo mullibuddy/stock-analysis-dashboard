@@ -88,7 +88,7 @@ export default function AIAnalysisSection({ stockData, onComplete }: AIAnalysisS
   if (state === 'complete' && analysis) {
     return (
       <div className="space-y-4 animate-fadeIn">
-        <div className="grid grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <AIBullCase sentences={analysis.bullCase} />
           <AIBearCase sentences={analysis.bearCase} />
         </div>
