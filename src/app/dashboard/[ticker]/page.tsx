@@ -120,6 +120,13 @@ async function AIAndNewsWrapper({
 }) {
   const stockData = await stockDataPromise
 
+  // If invalid ticker, suppress AI+Analyst+Earnings+News rows entirely
+  if (stockData.error) return null
+
+  // UX-04: AIAnalysisSection handles its own error state with retry button.
+  // The data sections (HeroSection, MetricsGrid, etc.) are always visible
+  // regardless of AI analysis state — they are separate Suspense boundaries.
+
   // Row 5: Analyst + Earnings — server components rendered here, passed as ReactNode
   const analystAndEarningsRow = (
     <div className="grid grid-cols-[2fr_3fr] gap-6">
