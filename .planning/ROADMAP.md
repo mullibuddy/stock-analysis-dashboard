@@ -82,12 +82,12 @@ Plans:
   3. On a mobile viewport (375px), all sections stack single column with the price chart full width immediately after the hero bar — no horizontal scrolling
   4. When Finnhub returns zero price, the UI shows the last close value and a "Market Closed" badge — not "$0.00"
   5. `next build` completes with zero errors — Recharts components use fixed pixel heights, all client components have `"use client"` directive
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 04-01: Progressive loading and skeletons — section fade-in animation, skeleton loader components for each dashboard section
-- [ ] 04-02: Error states and resilience — invalid ticker page, Claude failure with retry, market-closed detection and display
-- [ ] 04-03: Mobile layout and production build — responsive single-column layout, Recharts pixel height audit, `"use client"` directive audit, `next build` verification
+- [ ] 04-01-PLAN.md — Range bar, fade-in, and skeletons (52W range bar replaces PriceChart, fadeIn keyframe, content-shaped skeleton loaders)
+- [ ] 04-02-PLAN.md — Error states and market-closed detection (friendly invalid ticker layout, market-closed badge with last-close price)
+- [ ] 04-03-PLAN.md — Mobile layout and production build (responsive grid overrides, `next build` verification, human verification checkpoint)
 
 ## Progress
 
