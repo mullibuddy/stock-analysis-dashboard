@@ -70,7 +70,7 @@ Plans:
 Plans:
 - [x] 03-01-PLAN.md — Streaming route and parser (vitest install, parse-ai.ts module, route stub replaced with anthropic.messages.stream().toReadableStream())
 - [x] 03-02-PLAN.md — AI display components and state machine (AIBullCase, AIBearCase, AIVerdict, AIAnalysisSection with 5-state machine and stream consumer)
-- [ ] 03-03-PLAN.md — Dashboard wiring and news summary injection (AIAndNewsBlock wrapper, dashboard layout updated, NewsFeed accepts summaries prop, human verification checkpoint)
+- [x] 03-03-PLAN.md — Dashboard wiring and news summary injection (AIAndNewsBlock wrapper, dashboard layout updated, NewsFeed accepts summaries prop, human verification checkpoint)
 
 ### Phase 4: Polish & Production
 **Goal**: The dashboard is demo-ready — progressive section fade-in, skeleton loaders, graceful error states for every failure mode, mobile-responsive single-column layout, market-closed detection, and a clean production build with no Recharts height bugs or missing `"use client"` directives
@@ -85,7 +85,7 @@ Plans:
 **Plans**: 3 plans
 
 Plans:
-- [ ] 04-01-PLAN.md — Range bar, fade-in, and skeletons (52W range bar replaces PriceChart, fadeIn keyframe, content-shaped skeleton loaders)
+- [x] 04-01-PLAN.md — Range bar, fade-in, and skeletons (52W range bar replaces PriceChart, fadeIn keyframe, content-shaped skeleton loaders)
 - [ ] 04-02-PLAN.md — Error states and market-closed detection (friendly invalid ticker layout, market-closed badge with last-close price)
 - [ ] 04-03-PLAN.md — Mobile layout and production build (responsive grid overrides, `next build` verification, human verification checkpoint)
 
@@ -99,4 +99,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. Foundation | 4/4 | Complete    | 2026-05-21 |
 | 2. Dashboard UI | 4/4 | Complete | 2026-05-28 |
 | 3. AI Integration | 3/3 | Complete    | 2026-05-29 |
-| 4. Polish & Production | 0/3 | Not started | - |
+| 4. Polish & Production | 1/3 | In Progress | - |

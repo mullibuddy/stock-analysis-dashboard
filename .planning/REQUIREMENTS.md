@@ -94,8 +94,8 @@
 
 ### UX & Polish
 
-- [ ] **UX-01**: Dashboard sections fade in progressively as data arrives — hero and chart first, AI analysis when ready
-- [ ] **UX-02**: Skeleton loaders display for each section while data is loading
+- [x] **UX-01**: Dashboard sections fade in progressively as data arrives — hero and chart first, AI analysis when ready
+- [x] **UX-02**: Skeleton loaders display for each section while data is loading
 - [ ] **UX-03**: Invalid ticker shows a friendly error message: "We couldn't find data for [ticker]. Try a symbol like AAPL, TSLA, or NVDA."
 - [ ] **UX-04**: If Claude analysis fails, the data dashboard remains fully functional with a retry button for analysis only
 - [ ] **UX-05**: Mobile layout stacks all sections single column; price chart goes full width immediately after hero bar
@@ -185,8 +185,8 @@
 | AIUX-01 | Phase 3: AI Integration | Complete |
 | AIUX-02 | Phase 3: AI Integration | Complete |
 | AIUX-03 | Phase 3: AI Integration | Complete |
-| UX-01 | Phase 4: Polish & Production | Pending |
-| UX-02 | Phase 4: Polish & Production | Pending |
+| UX-01 | Phase 4: Polish & Production | Complete |
+| UX-02 | Phase 4: Polish & Production | Complete |
 | UX-03 | Phase 4: Polish & Production | Pending |
 | UX-04 | Phase 4: Polish & Production | Pending |
 | UX-05 | Phase 4: Polish & Production | Pending |

@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: completed
-stopped_at: Completed 03-03-PLAN.md
-last_updated: "2026-05-29T02:10:43.379Z"
-last_activity: 2026-05-29 — Completed Plan 03-03 (Dashboard Wiring and News Summary Injection)
+status: in_progress
+stopped_at: Completed 04-01-PLAN.md
+last_updated: "2026-05-29T14:20:00.000Z"
+last_activity: 2026-05-29 — Completed Plan 04-01 (52W Range Bar, Fade-In Animations, Skeleton Loaders)
 progress:
   total_phases: 4
   completed_phases: 3
-  total_plans: 11
-  completed_plans: 11
-  percent: 100
+  total_plans: 14
+  completed_plans: 12
+  percent: 86
 ---
 
 # Project State
@@ -25,12 +25,12 @@ See: .planning/PROJECT.md (updated 2026-05-20)
 
 ## Current Position
 
-Phase: 3 of 4 (AI Integration) — COMPLETE
-Plan: 3 of 3 in phase (all done)
-Status: Phase 3 Complete — ready for Phase 4
-Last activity: 2026-05-29 — Completed Plan 03-03 (Dashboard Wiring and News Summary Injection)
+Phase: 4 of 4 (Polish & Production) — IN PROGRESS
+Plan: 1 of 3 in phase (done) — Plans 2 and 3 remaining
+Status: Phase 4 Plan 1 Complete
+Last activity: 2026-05-29 — Completed Plan 04-01 (52W Range Bar, Fade-In Animations, Skeleton Loaders)
 
-Progress: [██████████] 100%
+Progress: [████████░░] 86%
 
 ## Performance Metrics
 
@@ -61,6 +61,7 @@ Progress: [██████████] 100%
 | Phase 03-ai-integration P01 | 22 | 2 tasks | 6 files |
 | Phase 03-ai-integration P02 | 18 | 2 tasks | 4 files |
 | Phase 03-ai-integration P03 | 40 | 3 tasks | 4 files |
+| Phase 04-polish-and-production P01 | 8 min | 2 tasks | 12 files |
 
 ## Accumulated Context
 
@@ -104,6 +105,9 @@ Recent decisions affecting current work:
 - [Phase 03-ai-integration P02]: onComplete callback fires with newsSummaries after complete state — Plan 03-03 NewsFeed injection point
 - [Phase 03-ai-integration]: toReadableStream() replaced with finalText() in ai-analysis route to avoid SSE framing — client receives plain assembled text for JSON.parse
 - [Phase 03-ai-integration]: analystAndEarningsRow passed as ReactNode from server to AIAndNewsBlock client component to preserve server/client boundary for AnalystSentiment and EarningsSnapshot
+- [Phase 04-01]: @vitejs/plugin-react added to vitest.config.ts — vite:import-analysis cannot parse JSX files with jsx:preserve without a React plugin; esbuild and oxc config options do not affect the pre-transform analysis phase
+- [Phase 04-01]: Math helpers (computeRangePosition, computePctFromLow, computePctFromHigh) co-located in PriceChart.tsx and exported — keeps import path clean for tests without extra files
+- [Phase 04-01]: animate-fadeIn applied to AI complete state only (not idle/analyzing/error) — fade should only fire when full content appears
 
 ### Pending Todos
 
@@ -119,6 +123,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-05-29T02:04:19.565Z
-Stopped at: Completed 03-03-PLAN.md
+Last session: 2026-05-29T14:20:00.000Z
+Stopped at: Completed 04-01-PLAN.md
 Resume file: None
