@@ -54,11 +54,11 @@
 
 ### AI Analysis
 
-- [ ] **AI-01**: `/api/ai-analysis` route calls Claude claude-sonnet-4-6 with ticker, price, P/E, 52W range, and recent news headlines as context — no separate web search
-- [ ] **AI-02**: Claude response streams token-by-token via `ReadableStream` — not buffered before returning
-- [ ] **AI-03**: Prompt instructs Claude to return structured JSON: `{ bullCase: string[], bearCase: string[], verdict: string, newsSummaries: string[] }`
-- [ ] **AI-04**: Client-side JSON parser strips markdown fences before parsing and handles malformed JSON with a try/catch fallback
-- [ ] **AI-05**: `max_tokens` set to minimum 2048 to prevent truncation of the full analysis shape
+- [x] **AI-01**: `/api/ai-analysis` route calls Claude claude-sonnet-4-6 with ticker, price, P/E, 52W range, and recent news headlines as context — no separate web search
+- [x] **AI-02**: Claude response streams token-by-token via `ReadableStream` — not buffered before returning
+- [x] **AI-03**: Prompt instructs Claude to return structured JSON: `{ bullCase: string[], bearCase: string[], verdict: string, newsSummaries: string[] }`
+- [x] **AI-04**: Client-side JSON parser strips markdown fences before parsing and handles malformed JSON with a try/catch fallback
+- [x] **AI-05**: `max_tokens` set to minimum 2048 to prevent truncation of the full analysis shape
 - [ ] **AI-06**: Bull case displays 3 specific, punchy sentences — green styling
 - [ ] **AI-07**: Bear case displays 3 specific, punchy sentences — red styling
 - [ ] **AI-08**: AI verdict displays as a single synthesis paragraph below the two cases
@@ -173,11 +173,11 @@
 | NEWS-03 | Phase 2: Dashboard UI | Complete |
 | NEWS-04 | Phase 2: Dashboard UI | Complete |
 | NEWS-05 | Phase 3: AI Integration | Pending |
-| AI-01 | Phase 3: AI Integration | Pending |
-| AI-02 | Phase 3: AI Integration | Pending |
-| AI-03 | Phase 3: AI Integration | Pending |
-| AI-04 | Phase 3: AI Integration | Pending |
-| AI-05 | Phase 3: AI Integration | Pending |
+| AI-01 | Phase 3: AI Integration | Complete |
+| AI-02 | Phase 3: AI Integration | Complete |
+| AI-03 | Phase 3: AI Integration | Complete |
+| AI-04 | Phase 3: AI Integration | Complete |
+| AI-05 | Phase 3: AI Integration | Complete |
 | AI-06 | Phase 3: AI Integration | Pending |
 | AI-07 | Phase 3: AI Integration | Pending |
 | AI-08 | Phase 3: AI Integration | Pending |

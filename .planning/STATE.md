@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 02-04-PLAN.md
-last_updated: "2026-05-28T01:25:20.973Z"
+stopped_at: Completed 03-01-PLAN.md
+last_updated: "2026-05-29T00:42:00.623Z"
 last_activity: 2026-05-28 — Completed Plan 02-03 (MetricsGrid and AnalystSentiment)
 progress:
   total_phases: 4
   completed_phases: 2
-  total_plans: 8
-  completed_plans: 8
+  total_plans: 11
+  completed_plans: 9
   percent: 100
 ---
 
@@ -58,6 +58,7 @@ Progress: [██████████] 100%
 | Phase 02-dashboard-ui P02 | — | 1 tasks | 2 files |
 | Phase 02-dashboard-ui P03 | 3 min | 2 tasks | 2 files |
 | Phase 02 P04 | 6 | 2 tasks | 2 files |
+| Phase 03-ai-integration P01 | 22 | 2 tasks | 6 files |
 
 ## Accumulated Context
 
@@ -92,6 +93,10 @@ Recent decisions affecting current work:
 - [Phase 02-04]: EarningsSnapshot returns null when earnings array absent — prevents broken layout for ETFs with no earnings
 - [Phase 02-04]: NewsFeed renders empty-state section (not null) when news absent — preserves layout rhythm
 - [Phase 02-04]: Beat/Miss EPS badge threshold at ±1% to avoid false signals from floating-point rounding
+- [Phase 03-ai-integration]: vitest pool set to vmThreads — default forks pool times out on macOS paths containing spaces
+- [Phase 03-ai-integration]: vitest include restricted to src/ — sibling cold-outreach-personalizer tests bleed into root vitest scan
+- [Phase 03-ai-integration]: buildUserPrompt excludes candles — 100KB+ arrays waste Claude tokens, only quote/metrics/news/profile used
+- [Phase 03-ai-integration]: No Content-Type on streaming response — anthropic SDK toReadableStream() + Next.js handles SSE framing automatically
 
 ### Pending Todos
 
@@ -107,6 +112,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-05-28T01:12:15.434Z
-Stopped at: Completed 02-04-PLAN.md
+Last session: 2026-05-29T00:42:00.621Z
+Stopped at: Completed 03-01-PLAN.md
 Resume file: None
