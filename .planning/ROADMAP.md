@@ -15,7 +15,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 1: Foundation** - TypeScript types, Finnhub API library, data route with parallel fetching, AI route skeleton
 - [ ] **Phase 2: Dashboard UI** - Landing page, dashboard shell, hero bar, price chart, metrics, analyst sentiment, earnings, news feed
 - [x] **Phase 3: AI Integration** - Claude streaming route, client-side stream consumer, state machine, structured JSON output, news summaries (completed 2026-05-29)
-- [ ] **Phase 4: Polish & Production** - Progressive loading, skeleton states, error handling, mobile layout, market-closed detection, production build verification
+- [x] **Phase 4: Polish & Production** - Progressive loading, skeleton states, error handling, mobile layout, market-closed detection, production build verification (completed 2026-05-29)
 
 ## Phase Details
 
@@ -87,7 +87,7 @@ Plans:
 Plans:
 - [x] 04-01-PLAN.md — Range bar, fade-in, and skeletons (52W range bar replaces PriceChart, fadeIn keyframe, content-shaped skeleton loaders)
 - [x] 04-02-PLAN.md — Error states and market-closed detection (friendly invalid ticker layout, market-closed badge with last-close price)
-- [ ] 04-03-PLAN.md — Mobile layout and production build (responsive grid overrides, `next build` verification, human verification checkpoint)
+- [x] 04-03-PLAN.md — Mobile layout and production build (responsive grid overrides, `next build` verification, human verification checkpoint)
 
 ## Progress
 
@@ -99,4 +99,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. Foundation | 4/4 | Complete    | 2026-05-21 |
 | 2. Dashboard UI | 4/4 | Complete | 2026-05-28 |
 | 3. AI Integration | 3/3 | Complete    | 2026-05-29 |
-| 4. Polish & Production | 2/3 | In Progress | - |
+| 4. Polish & Production | 3/3 | Complete    | 2026-05-29 |
