@@ -59,16 +59,16 @@
 - [x] **AI-03**: Prompt instructs Claude to return structured JSON: `{ bullCase: string[], bearCase: string[], verdict: string, newsSummaries: string[] }`
 - [x] **AI-04**: Client-side JSON parser strips markdown fences before parsing and handles malformed JSON with a try/catch fallback
 - [x] **AI-05**: `max_tokens` set to minimum 2048 to prevent truncation of the full analysis shape
-- [ ] **AI-06**: Bull case displays 3 specific, punchy sentences — green styling
-- [ ] **AI-07**: Bear case displays 3 specific, punchy sentences — red styling
-- [ ] **AI-08**: AI verdict displays as a single synthesis paragraph below the two cases
-- [ ] **AI-09**: Disclaimer shown below analysis: "AI-generated analysis for informational purposes only. Not financial advice."
+- [x] **AI-06**: Bull case displays 3 specific, punchy sentences — green styling
+- [x] **AI-07**: Bear case displays 3 specific, punchy sentences — red styling
+- [x] **AI-08**: AI verdict displays as a single synthesis paragraph below the two cases
+- [x] **AI-09**: Disclaimer shown below analysis: "AI-generated analysis for informational purposes only. Not financial advice."
 
 ### AI Loading State
 
-- [ ] **AIUX-01**: While Claude is generating, animated status messages cycle: "Searching recent news on [Company]..." → "Analyzing market conditions..." → "Building bull and bear cases..."
-- [ ] **AIUX-02**: AI section has its own client-side state machine: `idle | analyzing | streaming | complete | error`
-- [ ] **AIUX-03**: AI section triggers its fetch after Finnhub data resolves — not on page mount
+- [x] **AIUX-01**: While Claude is generating, animated status messages cycle: "Searching recent news on [Company]..." → "Analyzing market conditions..." → "Building bull and bear cases..."
+- [x] **AIUX-02**: AI section has its own client-side state machine: `idle | analyzing | streaming | complete | error`
+- [x] **AIUX-03**: AI section triggers its fetch after Finnhub data resolves — not on page mount
 
 ### Analyst Sentiment
 
@@ -178,13 +178,13 @@
 | AI-03 | Phase 3: AI Integration | Complete |
 | AI-04 | Phase 3: AI Integration | Complete |
 | AI-05 | Phase 3: AI Integration | Complete |
-| AI-06 | Phase 3: AI Integration | Pending |
-| AI-07 | Phase 3: AI Integration | Pending |
-| AI-08 | Phase 3: AI Integration | Pending |
-| AI-09 | Phase 3: AI Integration | Pending |
-| AIUX-01 | Phase 3: AI Integration | Pending |
-| AIUX-02 | Phase 3: AI Integration | Pending |
-| AIUX-03 | Phase 3: AI Integration | Pending |
+| AI-06 | Phase 3: AI Integration | Complete |
+| AI-07 | Phase 3: AI Integration | Complete |
+| AI-08 | Phase 3: AI Integration | Complete |
+| AI-09 | Phase 3: AI Integration | Complete |
+| AIUX-01 | Phase 3: AI Integration | Complete |
+| AIUX-02 | Phase 3: AI Integration | Complete |
+| AIUX-03 | Phase 3: AI Integration | Complete |
 | UX-01 | Phase 4: Polish & Production | Pending |
 | UX-02 | Phase 4: Polish & Production | Pending |
 | UX-03 | Phase 4: Polish & Production | Pending |

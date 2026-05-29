@@ -68,8 +68,8 @@ Plans:
 **Plans**: 3 plans
 
 Plans:
-- [ ] 03-01-PLAN.md — Streaming route and parser (vitest install, parse-ai.ts module, route stub replaced with anthropic.messages.stream().toReadableStream())
-- [ ] 03-02-PLAN.md — AI display components and state machine (AIBullCase, AIBearCase, AIVerdict, AIAnalysisSection with 5-state machine and stream consumer)
+- [x] 03-01-PLAN.md — Streaming route and parser (vitest install, parse-ai.ts module, route stub replaced with anthropic.messages.stream().toReadableStream())
+- [x] 03-02-PLAN.md — AI display components and state machine (AIBullCase, AIBearCase, AIVerdict, AIAnalysisSection with 5-state machine and stream consumer)
 - [ ] 03-03-PLAN.md — Dashboard wiring and news summary injection (AIAndNewsBlock wrapper, dashboard layout updated, NewsFeed accepts summaries prop, human verification checkpoint)
 
 ### Phase 4: Polish & Production
@@ -98,5 +98,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 |-------|----------------|--------|-----------|
 | 1. Foundation | 4/4 | Complete    | 2026-05-21 |
 | 2. Dashboard UI | 4/4 | Complete | 2026-05-28 |
-| 3. AI Integration | 1/3 | In Progress|  |
+| 3. AI Integration | 2/3 | In Progress|  |
 | 4. Polish & Production | 0/3 | Not started | - |
