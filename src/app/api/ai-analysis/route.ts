@@ -60,7 +60,8 @@ export async function POST(request: NextRequest) {
       system: SYSTEM_PROMPT,
       messages: [{ role: 'user', content: buildUserPrompt(stockData) }],
     })
-    return new Response(stream.toReadableStream())
+    const text = await stream.finalText()
+    return new Response(text, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } })
   } catch (err) {
     const message = err instanceof Error ? err.message : 'Claude API error'
     return Response.json({ error: message }, { status: 500 })
