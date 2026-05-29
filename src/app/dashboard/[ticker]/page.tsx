@@ -172,7 +172,7 @@ export default async function DashboardPage({
       </Suspense>
 
       {/* Row 2: Chart (60%) | Metrics (40%) */}
-      <div className="grid grid-cols-1 md:grid-cols-[3fr_2fr] gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-[3fr_2fr] gap-6 items-start">
         <Suspense fallback={<ChartSkeleton />}>
           <PriceChart stockDataPromise={stockDataPromise} />
         </Suspense>
