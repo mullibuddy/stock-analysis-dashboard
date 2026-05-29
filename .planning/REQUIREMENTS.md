@@ -25,7 +25,7 @@
 
 - [x] **DASH-01**: Landing page (`/`) renders a ticker input form that navigates to `/dashboard/[ticker]` on submit
 - [x] **DASH-02**: Dynamic route `/dashboard/[ticker]` validates the ticker and renders the full dashboard layout
-- [ ] **DASH-03**: Desktop layout matches spec: Hero (full width), Chart (60%) + Metrics (40%), AI Bull | AI Bear (50/50), AI Verdict (full width), Analyst (40%) + Earnings (60%), News (full width) — AI rows complete in Phase 3
+- [x] **DASH-03**: Desktop layout matches spec: Hero (full width), Chart (60%) + Metrics (40%), AI Bull | AI Bear (50/50), AI Verdict (full width), Analyst (40%) + Earnings (60%), News (full width) — AI rows complete in Phase 3
 - [x] **DASH-04**: All Finnhub data is fetched as a promise (not awaited) at the page level and passed to Suspense-wrapped child sections
 
 ### Hero Bar
@@ -87,10 +87,10 @@
 ### News Feed
 
 - [x] **NEWS-01**: News feed displays 5 most recent news items from Finnhub (last 30 days)
-- [ ] **NEWS-02**: Each news card shows: headline (truncated to 2 lines), source name, publication date, and AI-generated one-sentence summary — AI summary injected in Phase 3; placeholder slot in place
+- [x] **NEWS-02**: Each news card shows: headline (truncated to 2 lines), source name, publication date, and AI-generated one-sentence summary — AI summary injected in Phase 3; placeholder slot in place
 - [x] **NEWS-03**: Each news card links to the full article (opens in new tab)
 - [x] **NEWS-04**: If fewer than 5 articles exist, shows "No recent news found" gracefully — no layout break
-- [ ] **NEWS-05**: News summaries come from the Claude AI analysis call (not a separate API call) — Phase 3
+- [x] **NEWS-05**: News summaries come from the Claude AI analysis call (not a separate API call) — Phase 3
 
 ### UX & Polish
 
@@ -172,7 +172,7 @@
 | NEWS-02 | Phase 2/3: Dashboard UI + AI Integration | Pending (AI summary is Phase 3) |
 | NEWS-03 | Phase 2: Dashboard UI | Complete |
 | NEWS-04 | Phase 2: Dashboard UI | Complete |
-| NEWS-05 | Phase 3: AI Integration | Pending |
+| NEWS-05 | Phase 3: AI Integration | Complete |
 | AI-01 | Phase 3: AI Integration | Complete |
 | AI-02 | Phase 3: AI Integration | Complete |
 | AI-03 | Phase 3: AI Integration | Complete |

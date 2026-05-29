@@ -14,7 +14,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation** - TypeScript types, Finnhub API library, data route with parallel fetching, AI route skeleton
 - [ ] **Phase 2: Dashboard UI** - Landing page, dashboard shell, hero bar, price chart, metrics, analyst sentiment, earnings, news feed
-- [ ] **Phase 3: AI Integration** - Claude streaming route, client-side stream consumer, state machine, structured JSON output, news summaries
+- [x] **Phase 3: AI Integration** - Claude streaming route, client-side stream consumer, state machine, structured JSON output, news summaries (completed 2026-05-29)
 - [ ] **Phase 4: Polish & Production** - Progressive loading, skeleton states, error handling, mobile layout, market-closed detection, production build verification
 
 ## Phase Details
@@ -98,5 +98,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 |-------|----------------|--------|-----------|
 | 1. Foundation | 4/4 | Complete    | 2026-05-21 |
 | 2. Dashboard UI | 4/4 | Complete | 2026-05-28 |
-| 3. AI Integration | 2/3 | In Progress|  |
+| 3. AI Integration | 3/3 | Complete   | 2026-05-29 |
 | 4. Polish & Production | 0/3 | Not started | - |

@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 03-02-PLAN.md
-last_updated: "2026-05-29T01:01:00Z"
+stopped_at: Completed 03-03-PLAN.md
+last_updated: "2026-05-29T02:04:19.567Z"
 last_activity: 2026-05-29 — Completed Plan 03-02 (AI Display Components)
 progress:
   total_phases: 4
-  completed_phases: 2
+  completed_phases: 3
   total_plans: 11
-  completed_plans: 10
-  percent: 91
+  completed_plans: 11
+  percent: 100
 ---
 
 # Project State
@@ -21,14 +21,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-05-20)
 
 **Core value:** Enter a ticker and see the full picture in one place — price, metrics, analyst sentiment, and an AI-generated bull/bear analysis — without bouncing between tabs.
-**Current focus:** Phase 2 — Dashboard UI (Plans 02-01 through 02-04 complete — all stub components replaced)
+**Current focus:** Phase 3 complete — AI integration done. Phase 4: Polish & Production is next.
 
 ## Current Position
 
-Phase: 3 of 4 (AI Integration)
-Plan: 2 of 3 in current phase
-Status: In Progress
-Last activity: 2026-05-29 — Completed Plan 03-02 (AI Display Components)
+Phase: 3 of 4 (AI Integration) — COMPLETE
+Plan: 3 of 3 in phase (all done)
+Status: Phase 3 Complete — ready for Phase 4
+Last activity: 2026-05-29 — Completed Plan 03-03 (Dashboard Wiring and News Summary Injection)
 
 Progress: [██████████] 100%
 
@@ -60,6 +60,7 @@ Progress: [██████████] 100%
 | Phase 02 P04 | 6 | 2 tasks | 2 files |
 | Phase 03-ai-integration P01 | 22 | 2 tasks | 6 files |
 | Phase 03-ai-integration P02 | 18 | 2 tasks | 4 files |
+| Phase 03-ai-integration P03 | 40 | 3 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -101,6 +102,8 @@ Recent decisions affecting current work:
 - [Phase 03-ai-integration P02]: AIAnalysisSection useCallback wraps runAnalysis — prevents stale closure in retry button onClick
 - [Phase 03-ai-integration P02]: Trigger useEffect depends only on stockData.ticker — fires once per ticker, not on every StockPayload reference change
 - [Phase 03-ai-integration P02]: onComplete callback fires with newsSummaries after complete state — Plan 03-03 NewsFeed injection point
+- [Phase 03-ai-integration]: toReadableStream() replaced with finalText() in ai-analysis route to avoid SSE framing — client receives plain assembled text for JSON.parse
+- [Phase 03-ai-integration]: analystAndEarningsRow passed as ReactNode from server to AIAndNewsBlock client component to preserve server/client boundary for AnalystSentiment and EarningsSnapshot
 
 ### Pending Todos
 
@@ -116,6 +119,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-05-29T01:01:00Z
-Stopped at: Completed 03-02-PLAN.md
+Last session: 2026-05-29T02:04:19.565Z
+Stopped at: Completed 03-03-PLAN.md
 Resume file: None
