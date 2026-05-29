@@ -16,26 +16,21 @@ export default function Loading() {
         </div>
       </div>
 
-      {/* Chart + Metrics skeleton */}
-      <div className="grid grid-cols-1 md:grid-cols-[3fr_2fr] gap-6">
-        {/* Chart skeleton — range bar shaped */}
-        <div className="rounded-lg border border-neutral-200 bg-white p-4 h-80 animate-pulse">
-          <div className="h-3 bg-neutral-200 rounded w-24 mb-4" />
-          <div className="relative h-2 rounded-full bg-neutral-200 my-8 mx-4" />
-          <div className="flex justify-between mt-10 mx-4">
-            <div className="h-3 bg-neutral-100 rounded w-20" />
-            <div className="h-3 bg-neutral-200 rounded w-16" />
-            <div className="h-3 bg-neutral-100 rounded w-20" />
-          </div>
+      {/* Range Bar + Metrics skeleton — combined card */}
+      <div className="rounded-lg border border-neutral-200 bg-white p-4 animate-pulse">
+        <div className="h-3 bg-neutral-200 rounded w-28 mb-6" />
+        <div className="relative h-2 rounded-full bg-neutral-200 my-6 mx-2" />
+        <div className="flex justify-between mt-10 mb-6 mx-2">
+          <div className="h-3 bg-neutral-100 rounded w-20" />
+          <div className="h-3 bg-neutral-200 rounded w-16" />
+          <div className="h-3 bg-neutral-100 rounded w-20" />
         </div>
-        {/* Metrics skeleton */}
-        <div className="rounded-lg border border-neutral-200 bg-white p-4 h-80 animate-pulse">
-          <div className="h-3 bg-neutral-200 rounded w-24 mb-4" />
-          <div className="grid grid-cols-2 gap-3">
-            {Array.from({ length: 8 }).map((_, i) => (
-              <div key={i} className="h-14 bg-neutral-100 rounded" />
-            ))}
-          </div>
+        <hr className="border-neutral-100 mb-4" />
+        <div className="h-3 bg-neutral-200 rounded w-24 mb-4" />
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          {Array.from({ length: 8 }).map((_, i) => (
+            <div key={i} className="h-14 bg-neutral-100 rounded" />
+          ))}
         </div>
       </div>
 

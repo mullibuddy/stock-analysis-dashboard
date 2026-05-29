@@ -1,5 +1,6 @@
 import { formatMetric } from '@/lib/utils'
 import type { StockPayload } from '@/types/stock'
+import { computeRangePosition, computePctFromLow, computePctFromHigh } from './PriceChart'
 
 type MetricFormat = 'currency' | 'percent' | 'number'
 
@@ -17,6 +18,14 @@ export default async function MetricsGrid({
 }) {
   const stockData = await stockDataPromise
   const m = stockData.metrics?.metric
+
+  const high52  = m?.['52WeekHigh'] as number | null ?? null
+  const low52   = m?.['52WeekLow']  as number | null ?? null
+  const current = stockData.quote?.c ?? null
+  const hasRange = !!(high52 && low52 && current)
+  const rangePosition = hasRange ? computeRangePosition(current!, low52!, high52!) : 50
+  const pctFromLow    = hasRange ? computePctFromLow(current!, low52!) : null
+  const pctFromHigh   = hasRange ? computePctFromHigh(current!, high52!) : null
 
   const cards: MetricCard[] = [
     {
@@ -71,8 +80,31 @@ export default async function MetricsGrid({
 
   return (
     <div className="rounded-lg border border-neutral-200 bg-white p-4 animate-fadeIn">
+      {/* 52-Week Range Bar */}
+      <h2 className="text-sm font-medium text-neutral-700 mb-4">52-Week Range</h2>
+      {hasRange ? (
+        <div className="px-2 mb-5">
+          <div className="relative h-2 rounded-full bg-neutral-100 my-5">
+            <div className="absolute h-full rounded-full bg-emerald-500" style={{ width: `${rangePosition}%` }} />
+            <div className="absolute top-1/2 -translate-y-1/2 w-3.5 h-3.5 rounded-full bg-emerald-500 border-2 border-white shadow-md -translate-x-1/2" style={{ left: `${rangePosition}%` }} />
+            <span className="absolute -bottom-5 left-0 text-xs text-neutral-500 font-mono">${low52!.toFixed(2)}</span>
+            <span className="absolute -bottom-5 right-0 text-xs text-neutral-500 font-mono">${high52!.toFixed(2)}</span>
+          </div>
+          <div className="mt-8 flex justify-between text-xs text-neutral-500">
+            <span>{pctFromLow}% from 52W low</span>
+            <span className="font-semibold tabular-nums text-neutral-800">${current!.toFixed(2)}</span>
+            <span>{pctFromHigh}% from 52W high</span>
+          </div>
+        </div>
+      ) : (
+        <p className="text-sm text-neutral-400 mb-5">Price range data unavailable.</p>
+      )}
+
+      <hr className="border-neutral-100 mb-4" />
+
+      {/* Key Metrics Grid */}
       <h2 className="text-sm font-medium text-neutral-700 mb-3">Key Metrics</h2>
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
         {cards.map((card) => {
           const formatted = formatMetric(card.value, card.format)
           return (
