@@ -86,7 +86,7 @@ Plans:
 
 Plans:
 - [x] 04-01-PLAN.md — Range bar, fade-in, and skeletons (52W range bar replaces PriceChart, fadeIn keyframe, content-shaped skeleton loaders)
-- [ ] 04-02-PLAN.md — Error states and market-closed detection (friendly invalid ticker layout, market-closed badge with last-close price)
+- [x] 04-02-PLAN.md — Error states and market-closed detection (friendly invalid ticker layout, market-closed badge with last-close price)
 - [ ] 04-03-PLAN.md — Mobile layout and production build (responsive grid overrides, `next build` verification, human verification checkpoint)
 
 ## Progress
@@ -99,4 +99,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. Foundation | 4/4 | Complete    | 2026-05-21 |
 | 2. Dashboard UI | 4/4 | Complete | 2026-05-28 |
 | 3. AI Integration | 3/3 | Complete    | 2026-05-29 |
-| 4. Polish & Production | 1/3 | In Progress | - |
+| 4. Polish & Production | 2/3 | In Progress | - |

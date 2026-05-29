@@ -96,10 +96,10 @@
 
 - [x] **UX-01**: Dashboard sections fade in progressively as data arrives — hero and chart first, AI analysis when ready
 - [x] **UX-02**: Skeleton loaders display for each section while data is loading
-- [ ] **UX-03**: Invalid ticker shows a friendly error message: "We couldn't find data for [ticker]. Try a symbol like AAPL, TSLA, or NVDA."
-- [ ] **UX-04**: If Claude analysis fails, the data dashboard remains fully functional with a retry button for analysis only
+- [x] **UX-03**: Invalid ticker shows a friendly error message: "We couldn't find data for [ticker]. Try a symbol like AAPL, TSLA, or NVDA."
+- [x] **UX-04**: If Claude analysis fails, the data dashboard remains fully functional with a retry button for analysis only
 - [ ] **UX-05**: Mobile layout stacks all sections single column; price chart goes full width immediately after hero bar
-- [ ] **UX-06**: Market-closed state detected (Finnhub returns zero price) — UI shows last close price with a "Market Closed" indicator rather than $0.00
+- [x] **UX-06**: Market-closed state detected (Finnhub returns zero price) — UI shows last close price with a "Market Closed" indicator rather than $0.00
 - [ ] **UX-07**: Production build verified — Recharts heights set to fixed pixels (not percentage), all `"use client"` directives in place
 
 ## v2 Requirements
@@ -187,10 +187,10 @@
 | AIUX-03 | Phase 3: AI Integration | Complete |
 | UX-01 | Phase 4: Polish & Production | Complete |
 | UX-02 | Phase 4: Polish & Production | Complete |
-| UX-03 | Phase 4: Polish & Production | Pending |
-| UX-04 | Phase 4: Polish & Production | Pending |
+| UX-03 | Phase 4: Polish & Production | Complete |
+| UX-04 | Phase 4: Polish & Production | Complete |
 | UX-05 | Phase 4: Polish & Production | Pending |
-| UX-06 | Phase 4: Polish & Production | Pending |
+| UX-06 | Phase 4: Polish & Production | Complete |
 | UX-07 | Phase 4: Polish & Production | Pending |
 
 **Coverage:**
