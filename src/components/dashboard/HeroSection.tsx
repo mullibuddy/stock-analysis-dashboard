@@ -18,14 +18,22 @@ export default async function HeroSection({
 
   if (!stockData.profile || stockData.error) {
     return (
-      <div className="rounded-lg border border-red-100 bg-red-50 p-4 text-sm text-red-600 animate-fadeIn">
-        Unable to load data for {stockData.ticker}. Try a symbol like AAPL, TSLA, or NVDA.
+      <div className="rounded-lg border border-neutral-200 bg-white p-6 animate-fadeIn">
+        <p className="text-neutral-900 font-semibold text-lg">
+          We couldn&apos;t find data for {stockData.ticker}.
+        </p>
+        <p className="text-neutral-500 text-sm mt-1">
+          Try a symbol like AAPL, TSLA, or NVDA.
+        </p>
       </div>
     )
   }
 
   const { profile, quote, fetchedAt } = stockData
   const changeColor = quote && quote.d >= 0 ? 'text-[#10B981]' : 'text-[#F43F5E]'
+
+  // When market is closed: show previous close price; otherwise show current price
+  const displayPrice = stockData.marketClosed ? quote?.pc : quote?.c
 
   return (
     <div className="rounded-lg border border-neutral-200 bg-white p-4 flex items-center justify-between animate-fadeIn">
@@ -48,8 +56,15 @@ export default async function HeroSection({
       </div>
 
       <div className="text-right">
-        <div className="text-3xl font-bold tabular-nums">
-          {quote ? `$${quote.c.toFixed(2)}` : formatMetric(null, 'currency')}
+        <div className="flex items-center justify-end gap-2">
+          <div className="text-3xl font-bold tabular-nums">
+            {displayPrice != null ? `$${displayPrice.toFixed(2)}` : formatMetric(null, 'currency')}
+          </div>
+          {stockData.marketClosed && (
+            <span className="text-xs px-2 py-0.5 rounded-full bg-amber-100 text-amber-700 font-medium">
+              Market Closed
+            </span>
+          )}
         </div>
         {quote && (
           <div className={`text-sm font-medium tabular-nums ${changeColor}`}>
